@@ -4,7 +4,7 @@
 -- Written only by the server (Drizzle, DB owner); RLS on with no policies.
 
 -- Standard serving, so amounts can be ranked per serving (oxalate is ranked
--- by mg per serving, like Sally K. Norton's tables).
+-- by mg per serving).
 alter table foods add column if not exists serving_grams numeric(7, 2);
 alter table foods add column if not exists serving_label varchar(60);
 
@@ -12,7 +12,7 @@ create table if not exists food_measurements (
   id uuid primary key default gen_random_uuid(),
   food_id uuid not null references foods(id) on delete cascade,
   property varchar(30) not null,
-  -- Lab amount, e.g. 350 (mg per 100 g). Null for list sources like SIGHI.
+  -- Lab amount, e.g. 350 (mg per 100 g). Null for list sources (e.g. NIH/NIDDK).
   value_per_100g numeric(10, 3),
   unit varchar(20) not null default 'mg',
   -- Level as the source states it (list sources), e.g. 'high'.

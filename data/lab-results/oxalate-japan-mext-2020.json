@@ -1,0 +1,48 @@
+{
+ "property": "oxalate",
+ "source": {
+  "name": "Japan MEXT — Standard Tables of Food Composition 2020 (organic acids)",
+  "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+ },
+ "note": "Japanese government food composition table, organic-acid annex. Oxalic acid by HPLC, reported in g/100 g to one decimal, so each value is only accurate to about ±50 mg/100 g. Used only where that precision still settles the band.",
+ "foods": [
+  {
+   "food": "Peanuts",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 100,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "dry (raw), large-grain",
+     "sampleDescription": "らっかせい 大粒種 乾 (peanut, large-seeded, dried), food no. 05034; roasted (05035), butter peanuts (05036) and peanut butter (05037) also 0.1 g/100 g — Appended Table 2 (別表2 有機酸成分表), row 05034, column OXALAC = 0.1 g/100 g",
+     "citation": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan. Standard Tables of Food Composition in Japan 2020 (Eighth Revised Edition): Carbohydrates volume, Appended Table 2 - Organic acids per 100 g edible portion. Tokyo: MEXT; 2020 (data file updated 2021-12-27).",
+     "citationUrl": "https://www.mext.go.jp/content/20201225-mxt_kagsei-mext_01110_044.xlsx",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Chia Seeds",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 700,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "dry",
+     "sampleDescription": "チアシード 乾 (chia seed, dried), food no. 05046, water 6.5 g/100 g — Appended Table 2, row 05046, OXALAC = 0.7 g/100 g",
+     "citation": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan. Standard Tables of Food Composition in Japan 2020 (Eighth Revised Edition): Carbohydrates volume, Appended Table 2 - Organic acids per 100 g edible portion. Tokyo: MEXT; 2020 (data file updated 2021-12-27).",
+     "citationUrl": "https://www.mext.go.jp/content/20201225-mxt_kagsei-mext_01110_044.xlsx",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  }
+ ]
+}

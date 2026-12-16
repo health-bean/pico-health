@@ -38,7 +38,7 @@ export const adminTools: Anthropic.Tool[] = [
   {
     name: "update_food_triggers",
     description:
-      "Update one or more trigger properties for an existing food. Only the properties included in `updates` will be changed; others are left untouched. Every call MUST include `sources` citing the framework used for each updated property (e.g. SIGHI, RPAH/FAILSAFE, Harvard/TLO oxalate lists, published FODMAP lists, botanical/compositional classification). Never invent a citation. Updates are stored as review_status 'ai_proposed' pending practitioner review.",
+      "Update one or more trigger properties for an existing food. Only the properties included in `updates` will be changed; others are left untouched. Every call MUST include `sources` citing an open source for each updated property (a peer-reviewed study with PMID or DOI, public government data such as USDA/NIH/EFSA, or botanical/compositional classification; never a commercial or proprietary food list). Never invent a citation. Updates are stored as review_status 'ai_proposed' pending practitioner review.",
     input_schema: {
       type: "object" as const,
       properties: {
@@ -108,13 +108,13 @@ export const adminTools: Anthropic.Tool[] = [
         sources: {
           type: "object",
           description:
-            "REQUIRED citations for the property values being set. Keys are property names from `updates` (e.g. 'histamine'); a 'default' key may cover any property without its own entry. Each value is { source, ref? } naming the framework actually consulted (e.g. SIGHI, RPAH/FAILSAFE, Harvard or Trying Low Oxalates lists, published FODMAP lists, botanical/compositional classification). Never invent a citation.",
+            "REQUIRED citations for the property values being set. Keys are property names from `updates` (e.g. 'histamine'); a 'default' key may cover any property without its own entry. Each value is { source, ref? } naming the open source actually consulted (a peer-reviewed study with PMID or DOI, public government data, or botanical/compositional classification; never a commercial or proprietary food list). Never invent a citation.",
           additionalProperties: {
             type: "object",
             properties: {
               source: {
                 type: "string",
-                description: "Framework or reference used (e.g. 'SIGHI')",
+                description: "Study or dataset used (e.g. 'PMID 30558197' or 'USDA FoodData Central')",
               },
               ref: {
                 type: "string",
@@ -216,7 +216,7 @@ export const adminTools: Anthropic.Tool[] = [
             properties: {
               source: {
                 type: "string",
-                description: "Framework or reference used (e.g. 'SIGHI')",
+                description: "Study or dataset used (e.g. 'PMID 30558197' or 'USDA FoodData Central')",
               },
               ref: {
                 type: "string",

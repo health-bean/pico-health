@@ -1,0 +1,1079 @@
+{
+ "property": "fodmap",
+ "source": {
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov"
+ },
+ "note": "Open lab FODMAP panels (2026-12-16): Ispiryan 2020 J Cereal Sci (cereal ingredients), Pejcz 2024 Molecules (cooked grains), O'Leary 2026 J Sci Food Agric (beans). g per 100 g. Dry-matter values converted to as-eaten weight where noted.",
+ "foods": [
+  {
+   "food": "Wheat",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 1.703,
+     "unit": "g",
+     "preparation": "wholemeal wheat flour",
+     "sampleDescription": "wholemeal wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole meal'. DM values {\"fructans\": 1.88, \"gos\": 0.14, \"sorbitol\": 0.04, \"mannitol\": 0.01, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.44% (USDA Foundation FDC 790085 Flour, whole wheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0.127,
+     "unit": "g",
+     "preparation": "wholemeal wheat flour",
+     "sampleDescription": "wholemeal wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole meal'. DM values {\"fructans\": 1.88, \"gos\": 0.14, \"sorbitol\": 0.04, \"mannitol\": 0.01, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.44% (USDA Foundation FDC 790085 Flour, whole wheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0.036,
+     "unit": "g",
+     "preparation": "wholemeal wheat flour",
+     "sampleDescription": "wholemeal wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole meal'. DM values {\"fructans\": 1.88, \"gos\": 0.14, \"sorbitol\": 0.04, \"mannitol\": 0.01, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.44% (USDA Foundation FDC 790085 Flour, whole wheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0.009,
+     "unit": "g",
+     "preparation": "wholemeal wheat flour",
+     "sampleDescription": "wholemeal wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole meal'. DM values {\"fructans\": 1.88, \"gos\": 0.14, \"sorbitol\": 0.04, \"mannitol\": 0.01, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.44% (USDA Foundation FDC 790085 Flour, whole wheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "wholemeal wheat flour",
+     "sampleDescription": "wholemeal wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole meal'. DM values {\"fructans\": 1.88, \"gos\": 0.14, \"sorbitol\": 0.04, \"mannitol\": 0.01, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.44% (USDA Foundation FDC 790085 Flour, whole wheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "wholemeal wheat flour",
+     "sampleDescription": "wholemeal wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole meal'. DM values {\"fructans\": 1.88, \"gos\": 0.14, \"sorbitol\": 0.04, \"mannitol\": 0.01, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.44% (USDA Foundation FDC 790085 Flour, whole wheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "fructans",
+     "valuePer100g": 0.202,
+     "unit": "g",
+     "preparation": "cooked (boiled per pack instructions, Table 5)",
+     "sampleDescription": "cooked (boiled per pack instructions, Table 5) — Table 3 (fructan, g/100 g dry mass of cooked product, AOAC 999.03) row 'Bulgur wheat' = 0.5; Table 1 moisture of cooked grain = 59.53%. Fresh cooked value computed by us as DM x (1 - moisture) = 0.202 g/100 g.",
+     "citation": "Pejcz E, Wojciechowicz-Budzisz A, Spychaj R, Gil Z, Harasym J. Fructan Concentrations in Cooked Cereal Grains as a Nutritional Consideration for Low-FODMAP Diet. Molecules. 2024;29(2):282.",
+     "citationUrl": "https://doi.org/10.3390/molecules29020282",
+     "studyYear": 2024,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "White Flour",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 1.063,
+     "unit": "g",
+     "preparation": "white bakers' wheat flour",
+     "sampleDescription": "white bakers' wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Bakers flour'. DM values {\"fructans\": 1.19, \"gos\": 0.06, \"sorbitol\": 0.01, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 790146 Flour, bread, white).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0.054,
+     "unit": "g",
+     "preparation": "white bakers' wheat flour",
+     "sampleDescription": "white bakers' wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Bakers flour'. DM values {\"fructans\": 1.19, \"gos\": 0.06, \"sorbitol\": 0.01, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 790146 Flour, bread, white).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0.009,
+     "unit": "g",
+     "preparation": "white bakers' wheat flour",
+     "sampleDescription": "white bakers' wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Bakers flour'. DM values {\"fructans\": 1.19, \"gos\": 0.06, \"sorbitol\": 0.01, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 790146 Flour, bread, white).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "white bakers' wheat flour",
+     "sampleDescription": "white bakers' wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Bakers flour'. DM values {\"fructans\": 1.19, \"gos\": 0.06, \"sorbitol\": 0.01, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 790146 Flour, bread, white).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "white bakers' wheat flour",
+     "sampleDescription": "white bakers' wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Bakers flour'. DM values {\"fructans\": 1.19, \"gos\": 0.06, \"sorbitol\": 0.01, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 790146 Flour, bread, white).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "white bakers' wheat flour",
+     "sampleDescription": "white bakers' wheat flour — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Bakers flour'. DM values {\"fructans\": 1.19, \"gos\": 0.06, \"sorbitol\": 0.01, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 790146 Flour, bread, white).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Spelt",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0.759,
+     "unit": "g",
+     "preparation": "spelt flour/grain (ingredient)",
+     "sampleDescription": "spelt flour/grain (ingredient) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Spelt'. DM values {\"fructans\": 0.85, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 2003587 Flour, spelt, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0.116,
+     "unit": "g",
+     "preparation": "spelt flour/grain (ingredient)",
+     "sampleDescription": "spelt flour/grain (ingredient) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Spelt'. DM values {\"fructans\": 0.85, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 2003587 Flour, spelt, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "spelt flour/grain (ingredient)",
+     "sampleDescription": "spelt flour/grain (ingredient) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Spelt'. DM values {\"fructans\": 0.85, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 2003587 Flour, spelt, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "spelt flour/grain (ingredient)",
+     "sampleDescription": "spelt flour/grain (ingredient) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Spelt'. DM values {\"fructans\": 0.85, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 2003587 Flour, spelt, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "spelt flour/grain (ingredient)",
+     "sampleDescription": "spelt flour/grain (ingredient) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Spelt'. DM values {\"fructans\": 0.85, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 2003587 Flour, spelt, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "spelt flour/grain (ingredient)",
+     "sampleDescription": "spelt flour/grain (ingredient) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Spelt'. DM values {\"fructans\": 0.85, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 10.7% (USDA Foundation FDC 2003587 Flour, spelt, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Barley",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 1.243,
+     "unit": "g",
+     "preparation": "whole barley grain, raw",
+     "sampleDescription": "whole barley grain, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Barley (whole grains)'. DM values {\"fructans\": 1.38, \"gos\": 0.56, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.9% (USDA Foundation FDC 2512376 Flour, barley).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0.505,
+     "unit": "g",
+     "preparation": "whole barley grain, raw",
+     "sampleDescription": "whole barley grain, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Barley (whole grains)'. DM values {\"fructans\": 1.38, \"gos\": 0.56, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.9% (USDA Foundation FDC 2512376 Flour, barley).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole barley grain, raw",
+     "sampleDescription": "whole barley grain, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Barley (whole grains)'. DM values {\"fructans\": 1.38, \"gos\": 0.56, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.9% (USDA Foundation FDC 2512376 Flour, barley).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole barley grain, raw",
+     "sampleDescription": "whole barley grain, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Barley (whole grains)'. DM values {\"fructans\": 1.38, \"gos\": 0.56, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.9% (USDA Foundation FDC 2512376 Flour, barley).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole barley grain, raw",
+     "sampleDescription": "whole barley grain, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Barley (whole grains)'. DM values {\"fructans\": 1.38, \"gos\": 0.56, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.9% (USDA Foundation FDC 2512376 Flour, barley).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole barley grain, raw",
+     "sampleDescription": "whole barley grain, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Barley (whole grains)'. DM values {\"fructans\": 1.38, \"gos\": 0.56, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 9.9% (USDA Foundation FDC 2512376 Flour, barley).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "fructans",
+     "valuePer100g": 0.332,
+     "unit": "g",
+     "preparation": "cooked (boiled per pack instructions, Table 5)",
+     "sampleDescription": "cooked (boiled per pack instructions, Table 5) — Table 3 (fructan, g/100 g dry mass of cooked product, AOAC 999.03) row 'Fine pearl barley groats' = 1.44; Table 1 moisture of cooked grain = 76.93%. Fresh cooked value computed by us as DM x (1 - moisture) = 0.332 g/100 g.",
+     "citation": "Pejcz E, Wojciechowicz-Budzisz A, Spychaj R, Gil Z, Harasym J. Fructan Concentrations in Cooked Cereal Grains as a Nutritional Consideration for Low-FODMAP Diet. Molecules. 2024;29(2):282.",
+     "citationUrl": "https://doi.org/10.3390/molecules29020282",
+     "studyYear": 2024,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "fructans",
+     "valuePer100g": 0.264,
+     "unit": "g",
+     "preparation": "cooked (boiled per pack instructions, Table 5)",
+     "sampleDescription": "cooked (boiled per pack instructions, Table 5) — Table 3 (fructan, g/100 g dry mass of cooked product, AOAC 999.03) row 'Barley groats' = 0.59; Table 1 moisture of cooked grain = 55.17%. Fresh cooked value computed by us as DM x (1 - moisture) = 0.264 g/100 g.",
+     "citation": "Pejcz E, Wojciechowicz-Budzisz A, Spychaj R, Gil Z, Harasym J. Fructan Concentrations in Cooked Cereal Grains as a Nutritional Consideration for Low-FODMAP Diet. Molecules. 2024;29(2):282.",
+     "citationUrl": "https://doi.org/10.3390/molecules29020282",
+     "studyYear": 2024,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Oats",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole oat flour, raw",
+     "sampleDescription": "whole oat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole Oat flour'. DM values {\"fructans\": 0, \"gos\": 0.31, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.86% (USDA Foundation FDC 2261421 Flour, oat, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0.283,
+     "unit": "g",
+     "preparation": "whole oat flour, raw",
+     "sampleDescription": "whole oat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole Oat flour'. DM values {\"fructans\": 0, \"gos\": 0.31, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.86% (USDA Foundation FDC 2261421 Flour, oat, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole oat flour, raw",
+     "sampleDescription": "whole oat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole Oat flour'. DM values {\"fructans\": 0, \"gos\": 0.31, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.86% (USDA Foundation FDC 2261421 Flour, oat, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole oat flour, raw",
+     "sampleDescription": "whole oat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole Oat flour'. DM values {\"fructans\": 0, \"gos\": 0.31, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.86% (USDA Foundation FDC 2261421 Flour, oat, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole oat flour, raw",
+     "sampleDescription": "whole oat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole Oat flour'. DM values {\"fructans\": 0, \"gos\": 0.31, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.86% (USDA Foundation FDC 2261421 Flour, oat, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "whole oat flour, raw",
+     "sampleDescription": "whole oat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Whole Oat flour'. DM values {\"fructans\": 0, \"gos\": 0.31, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.86% (USDA Foundation FDC 2261421 Flour, oat, whole grain).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Buckwheat Flour",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "buckwheat flour, raw",
+     "sampleDescription": "buckwheat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Buckwheat flour'. DM values {\"fructans\": 0, \"gos\": 0.01, \"sorbitol\": 0.17, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 12.0% (USDA Foundation FDC 2512374 Flour, buckwheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0.009,
+     "unit": "g",
+     "preparation": "buckwheat flour, raw",
+     "sampleDescription": "buckwheat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Buckwheat flour'. DM values {\"fructans\": 0, \"gos\": 0.01, \"sorbitol\": 0.17, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 12.0% (USDA Foundation FDC 2512374 Flour, buckwheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0.15,
+     "unit": "g",
+     "preparation": "buckwheat flour, raw",
+     "sampleDescription": "buckwheat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Buckwheat flour'. DM values {\"fructans\": 0, \"gos\": 0.01, \"sorbitol\": 0.17, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 12.0% (USDA Foundation FDC 2512374 Flour, buckwheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "buckwheat flour, raw",
+     "sampleDescription": "buckwheat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Buckwheat flour'. DM values {\"fructans\": 0, \"gos\": 0.01, \"sorbitol\": 0.17, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 12.0% (USDA Foundation FDC 2512374 Flour, buckwheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "buckwheat flour, raw",
+     "sampleDescription": "buckwheat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Buckwheat flour'. DM values {\"fructans\": 0, \"gos\": 0.01, \"sorbitol\": 0.17, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 12.0% (USDA Foundation FDC 2512374 Flour, buckwheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "buckwheat flour, raw",
+     "sampleDescription": "buckwheat flour, raw — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Buckwheat flour'. DM values {\"fructans\": 0, \"gos\": 0.01, \"sorbitol\": 0.17, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 12.0% (USDA Foundation FDC 2512374 Flour, buckwheat).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Cornstarch",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "corn starch",
+     "sampleDescription": "corn starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Corn starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "corn starch",
+     "sampleDescription": "corn starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Corn starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "corn starch",
+     "sampleDescription": "corn starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Corn starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "corn starch",
+     "sampleDescription": "corn starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Corn starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "corn starch",
+     "sampleDescription": "corn starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Corn starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "corn starch",
+     "sampleDescription": "corn starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Corn starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Potato Starch",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "potato starch",
+     "sampleDescription": "potato starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Potato starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "potato starch",
+     "sampleDescription": "potato starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Potato starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "potato starch",
+     "sampleDescription": "potato starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Potato starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "potato starch",
+     "sampleDescription": "potato starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Potato starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "potato starch",
+     "sampleDescription": "potato starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Potato starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "potato starch",
+     "sampleDescription": "potato starch — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Potato starch'. DM values {\"fructans\": 0, \"gos\": 0, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 0% (none needed (all n.d.)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Brown Rice",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching)",
+     "sampleDescription": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Brown rice'. DM values {\"fructans\": 0, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 70.27% (USDA SR FDC 169704 Rice, brown, long-grain, cooked (cooked moisture applied to the raw-grain DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 0.039,
+     "unit": "g",
+     "preparation": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching)",
+     "sampleDescription": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Brown rice'. DM values {\"fructans\": 0, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 70.27% (USDA SR FDC 169704 Rice, brown, long-grain, cooked (cooked moisture applied to the raw-grain DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching)",
+     "sampleDescription": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Brown rice'. DM values {\"fructans\": 0, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 70.27% (USDA SR FDC 169704 Rice, brown, long-grain, cooked (cooked moisture applied to the raw-grain DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching)",
+     "sampleDescription": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Brown rice'. DM values {\"fructans\": 0, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 70.27% (USDA SR FDC 169704 Rice, brown, long-grain, cooked (cooked moisture applied to the raw-grain DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching)",
+     "sampleDescription": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Brown rice'. DM values {\"fructans\": 0, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 70.27% (USDA SR FDC 169704 Rice, brown, long-grain, cooked (cooked moisture applied to the raw-grain DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching)",
+     "sampleDescription": "cooked (raw-grain DM value scaled to cooked moisture; ignores any leaching) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Brown rice'. DM values {\"fructans\": 0, \"gos\": 0.13, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 70.27% (USDA SR FDC 169704 Rice, brown, long-grain, cooked (cooked moisture applied to the raw-grain DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "fructans",
+     "valuePer100g": 0.096,
+     "unit": "g",
+     "preparation": "cooked (boiled per pack instructions, Table 5)",
+     "sampleDescription": "cooked (boiled per pack instructions, Table 5) — Table 3 (fructan, g/100 g dry mass of cooked product, AOAC 999.03) row 'Brown rice' = 0.26; Table 1 moisture of cooked grain = 63.15%. Fresh cooked value computed by us as DM x (1 - moisture) = 0.096 g/100 g.",
+     "citation": "Pejcz E, Wojciechowicz-Budzisz A, Spychaj R, Gil Z, Harasym J. Fructan Concentrations in Cooked Cereal Grains as a Nutritional Consideration for Low-FODMAP Diet. Molecules. 2024;29(2):282.",
+     "citationUrl": "https://doi.org/10.3390/molecules29020282",
+     "studyYear": 2024,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Chickpeas",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "chickpea flour (dry)",
+     "sampleDescription": "chickpea flour (dry) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Chickpea flour'. DM values {\"fructans\": 0, \"gos\": 2.11, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.34% (USDA Foundation FDC 2779267 Chickpea flour (closest Foundation entry)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 1.934,
+     "unit": "g",
+     "preparation": "chickpea flour (dry)",
+     "sampleDescription": "chickpea flour (dry) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Chickpea flour'. DM values {\"fructans\": 0, \"gos\": 2.11, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.34% (USDA Foundation FDC 2779267 Chickpea flour (closest Foundation entry)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "chickpea flour (dry)",
+     "sampleDescription": "chickpea flour (dry) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Chickpea flour'. DM values {\"fructans\": 0, \"gos\": 2.11, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.34% (USDA Foundation FDC 2779267 Chickpea flour (closest Foundation entry)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "chickpea flour (dry)",
+     "sampleDescription": "chickpea flour (dry) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Chickpea flour'. DM values {\"fructans\": 0, \"gos\": 2.11, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.34% (USDA Foundation FDC 2779267 Chickpea flour (closest Foundation entry)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "chickpea flour (dry)",
+     "sampleDescription": "chickpea flour (dry) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Chickpea flour'. DM values {\"fructans\": 0, \"gos\": 2.11, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.34% (USDA Foundation FDC 2779267 Chickpea flour (closest Foundation entry)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "chickpea flour (dry)",
+     "sampleDescription": "chickpea flour (dry) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Chickpea flour'. DM values {\"fructans\": 0, \"gos\": 2.11, \"sorbitol\": 0, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 8.34% (USDA Foundation FDC 2779267 Chickpea flour (closest Foundation entry)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Split Peas",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas)",
+     "sampleDescription": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Yellow pea (whole seeds)'. DM values {\"fructans\": 0, \"gos\": 4.75, \"sorbitol\": 0.02, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 69.49% (USDA SR FDC 172429 Peas, split, mature seeds, cooked, boiled (cooked moisture applied to the raw-seed DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "gos",
+     "valuePer100g": 1.449,
+     "unit": "g",
+     "preparation": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas)",
+     "sampleDescription": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Yellow pea (whole seeds)'. DM values {\"fructans\": 0, \"gos\": 4.75, \"sorbitol\": 0.02, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 69.49% (USDA SR FDC 172429 Peas, split, mature seeds, cooked, boiled (cooked moisture applied to the raw-seed DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "sorbitol",
+     "valuePer100g": 0.006,
+     "unit": "g",
+     "preparation": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas)",
+     "sampleDescription": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Yellow pea (whole seeds)'. DM values {\"fructans\": 0, \"gos\": 4.75, \"sorbitol\": 0.02, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 69.49% (USDA SR FDC 172429 Peas, split, mature seeds, cooked, boiled (cooked moisture applied to the raw-seed DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "mannitol",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas)",
+     "sampleDescription": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Yellow pea (whole seeds)'. DM values {\"fructans\": 0, \"gos\": 4.75, \"sorbitol\": 0.02, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 69.49% (USDA SR FDC 172429 Peas, split, mature seeds, cooked, boiled (cooked moisture applied to the raw-seed DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "excess_fructose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas)",
+     "sampleDescription": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Yellow pea (whole seeds)'. DM values {\"fructans\": 0, \"gos\": 4.75, \"sorbitol\": 0.02, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 69.49% (USDA SR FDC 172429 Peas, split, mature seeds, cooked, boiled (cooked moisture applied to the raw-seed DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "component": "lactose",
+     "valuePer100g": 0,
+     "unit": "g",
+     "preparation": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas)",
+     "sampleDescription": "cooked (raw whole yellow pea seed DM scaled to cooked split-pea moisture; ignores leaching; whole pea is a proxy for split peas) — Table 2 'FODMAP contents of cereal-product ingredients' (g/100 g dry matter, HPAEC-PAD, duplicate), row 'Yellow pea (whole seeds)'. DM values {\"fructans\": 0, \"gos\": 4.75, \"sorbitol\": 0.02, \"mannitol\": 0, \"excess_fructose\": 0, \"lactose\": 0}; footnote c: no lactose detected in any ingredient. Converted to as-is with water 69.49% (USDA SR FDC 172429 Peas, split, mature seeds, cooked, boiled (cooked moisture applied to the raw-seed DM value)).",
+     "citation": "Ispiryan L, Zannini E, Arendt EK. Characterization of the FODMAP-profile in cereal-product ingredients. J Cereal Sci. 2020;92:102916.",
+     "citationUrl": "https://hdl.handle.net/10468/9797",
+     "studyYear": 2020,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Buckwheat",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0.055,
+     "unit": "g",
+     "preparation": "cooked (boiled per pack instructions, Table 5)",
+     "sampleDescription": "cooked (boiled per pack instructions, Table 5) — Table 3 (fructan, g/100 g dry mass of cooked product, AOAC 999.03) row 'White buckwheat groats' = 0.19; Table 1 moisture of cooked grain = 71.29%. Fresh cooked value computed by us as DM x (1 - moisture) = 0.055 g/100 g.",
+     "citation": "Pejcz E, Wojciechowicz-Budzisz A, Spychaj R, Gil Z, Harasym J. Fructan Concentrations in Cooked Cereal Grains as a Nutritional Consideration for Low-FODMAP Diet. Molecules. 2024;29(2):282.",
+     "citationUrl": "https://doi.org/10.3390/molecules29020282",
+     "studyYear": 2024,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "White Rice",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0.015,
+     "unit": "g",
+     "preparation": "cooked (boiled per pack instructions, Table 5)",
+     "sampleDescription": "cooked (boiled per pack instructions, Table 5) — Table 3 (fructan, g/100 g dry mass of cooked product, AOAC 999.03) row 'White long-grain rice' = 0.05; Table 1 moisture of cooked grain = 70.66%. Fresh cooked value computed by us as DM x (1 - moisture) = 0.015 g/100 g.",
+     "citation": "Pejcz E, Wojciechowicz-Budzisz A, Spychaj R, Gil Z, Harasym J. Fructan Concentrations in Cooked Cereal Grains as a Nutritional Consideration for Low-FODMAP Diet. Molecules. 2024;29(2):282.",
+     "citationUrl": "https://doi.org/10.3390/molecules29020282",
+     "studyYear": 2024,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Cornmeal",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "fructans",
+     "valuePer100g": 0.041,
+     "unit": "g",
+     "preparation": "cooked (boiled per pack instructions, Table 5)",
+     "sampleDescription": "cooked (boiled per pack instructions, Table 5) — Table 3 (fructan, g/100 g dry mass of cooked product, AOAC 999.03) row 'Corn groats' = 0.37; Table 1 moisture of cooked grain = 88.97%. Fresh cooked value computed by us as DM x (1 - moisture) = 0.041 g/100 g.",
+     "citation": "Pejcz E, Wojciechowicz-Budzisz A, Spychaj R, Gil Z, Harasym J. Fructan Concentrations in Cooked Cereal Grains as a Nutritional Consideration for Low-FODMAP Diet. Molecules. 2024;29(2):282.",
+     "citationUrl": "https://doi.org/10.3390/molecules29020282",
+     "studyYear": 2024,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Black Beans",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "gos",
+     "valuePer100g": 0.472,
+     "unit": "g",
+     "preparation": "canned, drained and rinsed (lab canning of Canadian-grown beans)",
+     "sampleDescription": "canned, drained and rinsed (lab canning of Canadian-grown beans) — Table 5 (RFO = raffinose-family oligosaccharides, % dry weight), market class 'Shiny Black / Matte Black', varieties AC Black Diamond, AAC Black Diamond 2, CDC Blackstrap: mean canned 1.62% DW (dry seed 3.90% DW). Converted by us with USDA Foundation water 70.8% for canned drained/rinsed beans (FDC 2644285).",
+     "citation": "O'Leary BM, Kumari V, Reid T, Balasubramanian P. Multi-environment evaluation of raffinose-family oligosaccharide content in diverse dry bean varieties and their reduction upon canning. J Sci Food Agric. 2026;106(3):1904-1913.",
+     "citationUrl": "https://doi.org/10.1002/jsfa.70303",
+     "studyYear": 2026,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Pinto Beans",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "gos",
+     "valuePer100g": 0.449,
+     "unit": "g",
+     "preparation": "canned, drained and rinsed (lab canning of Canadian-grown beans)",
+     "sampleDescription": "canned, drained and rinsed (lab canning of Canadian-grown beans) — Table 5 (RFO = raffinose-family oligosaccharides, % dry weight), market class 'Pinto', varieties L18PS644, L19PS653, L20PS716, AAC PT600, L20PS737, L19PS654, AAC PT601, L20PS739, L20PS742, Island, L20PS713, AAC Expedition, CDC WM-3, AAC Explorer: mean canned 1.57% DW (dry seed 3.60% DW). Converted by us with USDA Foundation water 71.3% for canned drained/rinsed beans (FDC 2644292).",
+     "citation": "O'Leary BM, Kumari V, Reid T, Balasubramanian P. Multi-environment evaluation of raffinose-family oligosaccharide content in diverse dry bean varieties and their reduction upon canning. J Sci Food Agric. 2026;106(3):1904-1913.",
+     "citationUrl": "https://doi.org/10.1002/jsfa.70303",
+     "studyYear": 2026,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "White Beans",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "gos",
+     "valuePer100g": 0.499,
+     "unit": "g",
+     "preparation": "canned, drained and rinsed (lab canning of Canadian-grown beans)",
+     "sampleDescription": "canned, drained and rinsed (lab canning of Canadian-grown beans) — Table 5 (RFO = raffinose-family oligosaccharides, % dry weight), market class 'Great Northern (GN)', varieties L17GN964, AAC Whitehorse, AAC GN963, AAC Alberta North, L20GN992, Resolute, AAC Whitestar: mean canned 1.72% DW (dry seed 3.64% DW). Converted by us with USDA Foundation water 71.0% for canned drained/rinsed beans (FDC 2644286).",
+     "citation": "O'Leary BM, Kumari V, Reid T, Balasubramanian P. Multi-environment evaluation of raffinose-family oligosaccharide content in diverse dry bean varieties and their reduction upon canning. J Sci Food Agric. 2026;106(3):1904-1913.",
+     "citationUrl": "https://doi.org/10.1002/jsfa.70303",
+     "studyYear": 2026,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Navy Beans",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "gos",
+     "valuePer100g": 0.499,
+     "unit": "g",
+     "preparation": "canned, drained and rinsed (lab canning of Canadian-grown beans)",
+     "sampleDescription": "canned, drained and rinsed (lab canning of Canadian-grown beans) — Table 5 (RFO = raffinose-family oligosaccharides, % dry weight), market class 'Great Northern (GN) — PROXY', varieties L17GN964, AAC Whitehorse, AAC GN963, AAC Alberta North, L20GN992, Resolute, AAC Whitestar: mean canned 1.72% DW (dry seed 3.64% DW). Converted by us with USDA Foundation water 71.0% for canned drained/rinsed beans (FDC 2644286).",
+     "citation": "O'Leary BM, Kumari V, Reid T, Balasubramanian P. Multi-environment evaluation of raffinose-family oligosaccharide content in diverse dry bean varieties and their reduction upon canning. J Sci Food Agric. 2026;106(3):1904-1913.",
+     "citationUrl": "https://doi.org/10.1002/jsfa.70303",
+     "studyYear": 2026,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Kidney Beans",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "component": "gos",
+     "valuePer100g": 0.429,
+     "unit": "g",
+     "preparation": "canned, drained and rinsed (lab canning of Canadian-grown beans)",
+     "sampleDescription": "canned, drained and rinsed (lab canning of Canadian-grown beans) — Table 5 (RFO = raffinose-family oligosaccharides, % dry weight), market class 'Red (small red) — PROXY', varieties AC Redbond, L20RE745: mean canned 1.38% DW (dry seed 3.41% DW). Converted by us with USDA Foundation water 68.8% for canned drained/rinsed beans (FDC 2644289).",
+     "citation": "O'Leary BM, Kumari V, Reid T, Balasubramanian P. Multi-environment evaluation of raffinose-family oligosaccharide content in diverse dry bean varieties and their reduction upon canning. J Sci Food Agric. 2026;106(3):1904-1913.",
+     "citationUrl": "https://doi.org/10.1002/jsfa.70303",
+     "studyYear": 2026,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  }
+ ]
+}

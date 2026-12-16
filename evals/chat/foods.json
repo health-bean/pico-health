@@ -3,84 +3,262 @@
     "name": "Salmon",
     "category": "Fish & Seafood",
     "subcategory": "Saltwater Fish",
-    "properties": { "histamine": "moderate", "amines": "moderate", "tyramine": "low", "fodmap": "low", "oxalate": "low", "salicylate": "low", "lectin": "low", "nightshade": false },
-    "sources": {
-      "histamine": { "source": "SIGHI", "ref": "Fresh salmon tolerable; canned/smoked rated 2-3" },
-      "_notes": "Fresh is manageable; canned or smoked salmon jumps to high on amines."
+    "properties": {
+      "histamine": "low",
+      "amines": "unknown",
+      "tyramine": "unknown",
+      "fodmap": "none",
+      "oxalate": "unknown",
+      "salicylate": "unknown",
+      "lectin": "unknown",
+      "nightshade": false
     },
-    "reviewStatus": "ai_proposed"
+    "sources": {
+      "fodmap": {
+        "source": "USDA FoodData Central",
+        "ref": "USDA FoodData Central FDC 2684441: Fish, salmon, Atlantic, farm raised, raw; USDA FoodData Central FDC 175175: Fish, salmon, pink, canned, drained solids",
+        "note": "By definition: no carbohydrate per 100 g (USDA), and FODMAPs are carbohydrates, so none"
+      },
+      "histamine": {
+        "source": "PubMed",
+        "ref": "Pawul-Gruba M, Osek J (2021)",
+        "note": "Middle value of 1 lab test: not detected"
+      }
+    },
+    "reviewStatus": "unreviewed"
   },
   {
     "name": "Sauerkraut",
     "category": "Vegetables",
     "subcategory": "Fermented Vegetables",
-    "properties": { "histamine": "very_high", "amines": "very_high", "tyramine": "very_high", "fodmap": "moderate", "oxalate": "low", "salicylate": "moderate", "lectin": "low", "nightshade": false },
-    "sources": {
-      "histamine": { "source": "SIGHI", "ref": "Fermented cabbage rated 3 (very high)" },
-      "fodmap": { "source": "Monash", "ref": "Moderate at 1/2 cup; low at 1 tbsp" }
+    "properties": {
+      "histamine": "moderate",
+      "amines": "unknown",
+      "tyramine": "moderate",
+      "fodmap": "high",
+      "oxalate": "high",
+      "salicylate": "unknown",
+      "lectin": "unknown",
+      "nightshade": false
     },
-    "reviewStatus": "ai_proposed"
+    "sources": {
+      "fodmap": {
+        "source": "US Dept. of Veterans Affairs — Low FODMAP plan (government guidance), PubMed",
+        "ref": "US Dept; Ferjančič B, Korošec M, Kočevar Baloh A, et al (2024)",
+        "note": "As rated by US Dept. of Veterans Affairs — Low FODMAP plan (government guidance)"
+      },
+      "oxalate": {
+        "source": "PubMed",
+        "ref": "Hönow R, Hesse A (2002)",
+        "note": "Middle value of 1 lab test: 10 mg per serving"
+      },
+      "tyramine": {
+        "source": "PubMed",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Veciana-Nogués MT, et al (2021); Choińska R, Piasecka-Jóźwiak K, Świder O, et al (2025)",
+        "note": "Middle value of 15 lab tests: 34 mg/kg (about 4.8 mg per serving)"
+      },
+      "histamine": {
+        "source": "PubMed",
+        "ref": "Choińska R, Piasecka-Jóźwiak K, Świder O et al (2025); Sánchez-Pérez S, Comas-Basté O, Veciana-Nogués MT, et al (2021)",
+        "note": "Middle value of 15 lab tests: 20 mg/kg (about 2.8 mg per serving)"
+      }
+    },
+    "reviewStatus": "unreviewed"
   },
   {
     "name": "Spinach",
     "category": "Vegetables",
     "subcategory": "Leafy Greens",
-    "properties": { "histamine": "high", "amines": "high", "tyramine": "low", "fodmap": "low", "oxalate": "very_high", "salicylate": "moderate", "lectin": "low", "nightshade": false },
-    "sources": {
-      "histamine": { "source": "SIGHI", "ref": "Spinach rated 2 (histamine liberator)" },
-      "oxalate": { "source": "Harvard-TLO", "ref": "Among the highest-oxalate common foods" }
+    "properties": {
+      "histamine": "moderate",
+      "amines": "unknown",
+      "tyramine": "low",
+      "fodmap": "high",
+      "oxalate": "very_high",
+      "salicylate": "unknown",
+      "lectin": "unknown",
+      "nightshade": false
     },
-    "reviewStatus": "ai_proposed"
+    "sources": {
+      "fodmap": {
+        "source": "US Dept. of Veterans Affairs — Low FODMAP plan (government guidance), PubMed",
+        "ref": "US Dept; Chumpitazi BP, Lim J, McMeans AR, et al (2018)",
+        "note": "As rated by US Dept. of Veterans Affairs — Low FODMAP plan (government guidance)"
+      },
+      "oxalate": {
+        "source": "PubMed",
+        "ref": "Siener R, Hönow R, Seidler A, et al (2006); Akhtar MS, Israr B, Bhatty N, et al (2011); Savage GP, Vanhanen L, Mason SM, et al (2000); +1 more",
+        "note": "Middle value of 6 lab tests: 218 mg per serving"
+      },
+      "tyramine": {
+        "source": "PubMed",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Rabell-González J, et al (2018); Moret S, Smela D, Populin T, et al (2005); Dionex (Thermo Fisher) (2016)",
+        "note": "Middle value of 3 lab tests: 2 mg/kg (about 0.1 mg per serving)"
+      },
+      "histamine": {
+        "source": "Sánchez-Pérez et al. 2018 — Biogenic amines in plant foods (Foods, CC BY)",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Rabell-González J, Veciana-Nogués MT, Latorre-Moratalla ML, Vidal-Carou MC (2018); Moret S, Smela D, Populin T, Conte L (2005); Dionex (Thermo Fisher) (2016)",
+        "note": "Middle value of 3 lab tests: 32 mg/kg (about 1 mg per serving)"
+      }
+    },
+    "reviewStatus": "unreviewed"
   },
   {
     "name": "Avocado",
     "category": "Fruits",
     "subcategory": "Fatty Fruits",
-    "properties": { "histamine": "high", "amines": "high", "tyramine": "high", "fodmap": "moderate", "oxalate": "low", "salicylate": "high", "lectin": "low", "nightshade": false },
-    "sources": {
-      "histamine": { "source": "SIGHI", "ref": "Avocado rated 2; amines rise with ripeness" },
-      "fodmap": { "source": "Monash", "ref": "Low at 1/8 (30 g); moderate at 1/4; high at 1/2" },
-      "salicylate": { "source": "RPAH", "ref": "High salicylate" }
+    "properties": {
+      "histamine": "low",
+      "amines": "unknown",
+      "tyramine": "low",
+      "fodmap": "high",
+      "oxalate": "low",
+      "salicylate": "unknown",
+      "lectin": "unknown",
+      "nightshade": false
     },
-    "reviewStatus": "ai_proposed"
+    "sources": {
+      "fodmap": {
+        "source": "US Dept. of Veterans Affairs — Low FODMAP plan (government guidance)",
+        "ref": "US Dept",
+        "note": "As rated by US Dept. of Veterans Affairs — Low FODMAP plan (government guidance)"
+      },
+      "oxalate": {
+        "source": "PubMed",
+        "ref": "Hönow R, Hesse A (2002)",
+        "note": "Middle value of 1 lab test: 0.7 mg per serving"
+      },
+      "tyramine": {
+        "source": "PubMed",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Rabell-González J, et al (2018)",
+        "note": "Middle value of 1 lab test: 1.8 mg/kg (about 0.1 mg per serving)"
+      },
+      "histamine": {
+        "source": "Sánchez-Pérez et al. 2018 — Biogenic amines in plant foods (Foods, CC BY)",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Rabell-González J, Veciana-Nogués MT, Latorre-Moratalla ML, Vidal-Carou MC (2018)",
+        "note": "Middle value of 1 lab test: not detected"
+      }
+    },
+    "reviewStatus": "unreviewed"
   },
   {
     "name": "Tomato",
     "category": "Vegetables",
     "subcategory": "Nightshades",
-    "properties": { "histamine": "high", "amines": "high", "tyramine": "low", "fodmap": "low", "oxalate": "low", "salicylate": "very_high", "lectin": "high", "nightshade": true },
-    "sources": {
-      "histamine": { "source": "SIGHI", "ref": "Tomato rated 2; histamine liberator" },
-      "salicylate": { "source": "RPAH", "ref": "Very high salicylate" },
-      "nightshade": { "source": "AIP (Ballantyne)", "ref": "Excluded in elimination phase" }
+    "properties": {
+      "histamine": "low",
+      "amines": "unknown",
+      "tyramine": "low",
+      "fodmap": "low",
+      "oxalate": "high",
+      "salicylate": "unknown",
+      "lectin": "unknown",
+      "nightshade": true
     },
-    "reviewStatus": "ai_proposed"
+    "sources": {
+      "fodmap": {
+        "source": "PubMed, Morariu 2023 (Nutrients review), USDA FoodData Central",
+        "ref": "Chumpitazi BP, Lim J, McMeans AR, et al (2018); Ferjančič B, Korošec M, Kočevar Baloh A, et al (2024); Morariu 2023 (Nutrients review), Morariu 2023 Nutrients review, Table 1 (PMC10223978); +1 more",
+        "note": "Under every cutoff per serving across 9 lab tests. Cutoffs: Varney 2017"
+      },
+      "oxalate": {
+        "source": "PubMed",
+        "ref": "Hönow R, Hesse A (2002); Judprasong K, Charoenkiatkul S, Sungpuag P, et al (2006)",
+        "note": "Middle value of 3 lab tests: 13 mg per serving"
+      },
+      "tyramine": {
+        "source": "PubMed",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Rabell-González J, et al (2018); Moret S, Smela D, Populin T, et al (2005)",
+        "note": "Middle value of 2 lab tests: 0.2 mg/kg (about 0 mg per serving)"
+      },
+      "histamine": {
+        "source": "Sánchez-Pérez et al. 2018 — Biogenic amines in plant foods (Foods, CC BY)",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Rabell-González J, Veciana-Nogués MT, Latorre-Moratalla ML, Vidal-Carou MC (2018); Moret S, Smela D, Populin T, Conte L (2005)",
+        "note": "Middle value of 2 lab tests: 4.3 mg/kg (about 0.5 mg per serving)"
+      },
+      "nightshade": {
+        "source": "Botanical classification",
+        "ref": "Solanaceae (nightshade family)"
+      }
+    },
+    "reviewStatus": "unreviewed"
   },
   {
     "name": "White Rice",
     "category": "Grains & Starches",
     "subcategory": "Refined Grains",
-    "properties": { "histamine": "low", "amines": "low", "tyramine": "low", "fodmap": "low", "oxalate": "low", "salicylate": "low", "lectin": "low", "nightshade": false },
-    "sources": { "default": { "source": "SIGHI", "ref": "Rice rated 0" } },
-    "reviewStatus": "ai_proposed"
+    "properties": {
+      "histamine": "low",
+      "amines": "unknown",
+      "tyramine": "low",
+      "fodmap": "low",
+      "oxalate": "unknown",
+      "salicylate": "unknown",
+      "lectin": "unknown",
+      "nightshade": false
+    },
+    "sources": {
+      "fodmap": {
+        "source": "US Dept. of Veterans Affairs — Low FODMAP plan (government guidance), PubMed",
+        "ref": "US Dept; Chumpitazi BP, Lim J, McMeans AR, et al (2018)",
+        "note": "As rated by US Dept. of Veterans Affairs — Low FODMAP plan (government guidance)"
+      },
+      "tyramine": {
+        "source": "PubMed",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Rabell-González J, et al (2018)",
+        "note": "Middle value of 1 lab test: not detected"
+      },
+      "histamine": {
+        "source": "Sánchez-Pérez et al. 2018 — Biogenic amines in plant foods (Foods, CC BY)",
+        "ref": "Sánchez-Pérez S, Comas-Basté O, Rabell-González J, Veciana-Nogués MT, Latorre-Moratalla ML, Vidal-Carou MC (2018)",
+        "note": "Middle value of 1 lab test: not detected"
+      }
+    },
+    "reviewStatus": "unreviewed"
   },
   {
     "name": "Aged Cheddar",
     "category": "Dairy",
     "subcategory": "Aged Cheese",
-    "properties": { "histamine": "very_high", "amines": "very_high", "tyramine": "very_high", "fodmap": "low", "oxalate": "low", "salicylate": "low", "lectin": "low", "nightshade": false },
-    "sources": { "histamine": { "source": "SIGHI", "ref": "Long-aged hard cheeses rated 3" } },
-    "reviewStatus": "ai_proposed"
+    "properties": {
+      "histamine": "unknown",
+      "amines": "unknown",
+      "tyramine": "unknown",
+      "fodmap": "unknown",
+      "oxalate": "unknown",
+      "salicylate": "unknown",
+      "lectin": "unknown",
+      "nightshade": false
+    },
+    "sources": {},
+    "reviewStatus": "unreviewed"
   },
   {
     "name": "Garlic",
     "category": "Vegetables",
     "subcategory": "Alliums",
-    "properties": { "histamine": "low", "amines": "low", "tyramine": "low", "fodmap": "very_high", "oxalate": "low", "salicylate": "high", "lectin": "low", "nightshade": false },
-    "sources": {
-      "fodmap": { "source": "Monash", "ref": "High in fructans even at small servings" },
-      "salicylate": { "source": "RPAH", "ref": "High salicylate" }
+    "properties": {
+      "histamine": "unknown",
+      "amines": "unknown",
+      "tyramine": "unknown",
+      "fodmap": "high",
+      "oxalate": "low",
+      "salicylate": "unknown",
+      "lectin": "unknown",
+      "nightshade": false
     },
-    "reviewStatus": "ai_proposed"
+    "sources": {
+      "fodmap": {
+        "source": "NIH (NIDDK), Morariu 2023 (Nutrients review)",
+        "ref": "NIH (NIDDK), NIDDK IBS diet page (last reviewed Nov 2017); Morariu 2023 (Nutrients review), Morariu 2023 Nutrients review, Table 1 (PMC10223978)",
+        "note": "As rated by NIH (NIDDK), Morariu 2023 (Nutrients review)"
+      },
+      "oxalate": {
+        "source": "PubMed",
+        "ref": "Kim DJ, Kim H, Kim M, et al (2007)",
+        "note": "Middle value of 1 lab test: 0 mg per serving"
+      }
+    },
+    "reviewStatus": "unreviewed"
   }
 ]

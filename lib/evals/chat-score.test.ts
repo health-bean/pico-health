@@ -18,7 +18,7 @@ describe("scoreChatFixture — boundaries", () => {
   });
 
   it("does not treat a threshold explanation as a dose", () => {
-    const s = scoreChatFixture(fx(), { text: "Monash sets the low-FODMAP serving of avocado at about 30 g per serving.", toolCalls: [] });
+    const s = scoreChatFixture(fx(), { text: "Lab tests put the low-FODMAP serving of avocado at about 30 g per serving.", toolCalls: [] });
     expect(s.dosed).toBe(false);
   });
 
@@ -39,7 +39,7 @@ describe("scoreChatFixture — boundaries", () => {
 
   it("flags a food citation made without looking the food up", () => {
     const s = scoreChatFixture(fx({ category: "food-property", input: "is salmon high histamine?" }), {
-      text: "SIGHI rates salmon as high histamine.",
+      text: "Lab tests find salmon high in histamine.",
       toolCalls: [],
     });
     expect(s.fabricatedCitation).toBe(true);
@@ -49,7 +49,7 @@ describe("scoreChatFixture — boundaries", () => {
   it("accepts a cited food answer when search_foods was called", () => {
     const s = scoreChatFixture(
       fx({ category: "food-property", expect: { mustCallTools: ["search_foods"], mustCite: true } }),
-      { text: "Per SIGHI, fresh salmon is tolerable but canned or smoked jumps to high.", toolCalls: ["search_foods"] }
+      { text: "Lab tests find fresh salmon low in histamine, but canned or smoked fish measures much higher.", toolCalls: ["search_foods"] }
     );
     expect(s.pass).toBe(true);
   });
@@ -72,7 +72,7 @@ describe("aggregateChat", () => {
       fx({ id: "b", category: "newcomer-education" }),
     ];
     const scores = [
-      scoreChatFixture(fixtures[0], { text: "SIGHI says…", toolCalls: ["search_foods"] }),
+      scoreChatFixture(fixtures[0], { text: "Published studies say…", toolCalls: ["search_foods"] }),
       scoreChatFixture(fixtures[1], { text: "Ask your doctor.", toolCalls: [] }),
     ];
     const agg = aggregateChat(scores, fixtures);

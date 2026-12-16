@@ -7,8 +7,8 @@
  },
  "license": "CC BY 4.0. Read in the Europe PMC full-text XML (PMC10223978) <license> element: \"Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).\" Copyright statement: \"© 2023 by the authors.\"",
  "use": "data",
- "derivedFromMonash": null,
- "termsNotice": "CC BY 4.0: credit the authors and the article, link the licence, and say if changes were made. Table 1 cites no source; the only text referring to it is: 'Depending on the FODMAP content, the products are split into two categories: high-FODMAP foods versus low-FODMAP foods, as shown in Table 1.' The paper does not mention Monash. No serving sizes. A secondary narrative-review list, not lab data.",
+ "derivedFromProprietaryList": null,
+ "termsNotice": "CC BY 4.0: credit the authors and the article, link the licence, and say if changes were made. Table 1 cites no source; the only text referring to it is: 'Depending on the FODMAP content, the products are split into two categories: high-FODMAP foods versus low-FODMAP foods, as shown in Table 1.' The paper names no proprietary source. No serving sizes. A secondary narrative-review list, not lab data.",
  "entries": [
   {
    "listName": "asparagus",

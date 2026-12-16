@@ -95,7 +95,7 @@ function Summary({ data, food }: { data: PropertyData; food: Detail["food"] }) {
     }
     return (
       <div className="space-y-1 text-sm text-warm-600">
-        <p>Per serving ({serving}), Monash cutoffs (Varney 2017):</p>
+        <p>Per serving ({serving}), cutoffs from Varney 2017:</p>
         <ul className="list-inside list-disc">
           {r.fodmap.checks.map((c) => (
             <li key={c.name} className={c.over ? "font-medium text-warm-900" : undefined}>
@@ -441,7 +441,7 @@ function AddResult({
           </label>
           <label className="flex min-h-9 items-center gap-2">
             <input type="radio" checked={f.kind === "level"} onChange={() => set({ kind: "level" })} className="accent-teal-600" />
-            A level from a list <span className="text-warm-500">— e.g. SIGHI</span>
+            A level from an open list <span className="text-warm-500">— e.g. NIH (NIDDK)</span>
           </label>
         </div>
       </fieldset>

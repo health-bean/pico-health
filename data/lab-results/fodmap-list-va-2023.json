@@ -1,0 +1,1158 @@
+{
+ "property": "fodmap",
+ "source": {
+  "name": "US Dept. of Veterans Affairs — Low FODMAP plan (government guidance)",
+  "url": "https://www.nutrition.va.gov/docs/UpdatedPatientEd/MyLowFODMAPdietPersonalizedPlanMar2023.pdf",
+  "file": "My Low FODMAP Personalized Plan (Nutrition and Food Services, 03/2023)"
+ },
+ "license": "US federal government work (17 U.S.C. 105), public domain; no copyright notice on the document. Footer 'Nutrition and Food Services (03/2023) www.nutrition.va.gov'. Category structure (portion-dependent 'moderate and high' by sugar) mirrors Monash reintroduction categories, so the list is likely Monash-derived even though the document itself is public domain.",
+ "use": "data",
+ "derivedFromProprietaryList": "Likely: its sugar groups mirror a proprietary program. Shown to users as government guidance, not lab data.",
+ "termsNotice": "US federal government work, public domain.",
+ "entries": [
+  {
+   "listName": "Banana (green)",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Fruits '→ Banana, green'",
+   "level": "low",
+   "food": "Banana (green)",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Dragon Fruit",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Fruits '→ Dragon fruit'",
+   "level": "low",
+   "food": "Dragon Fruit",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Lime",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Fruits '→ Lemon and lime'",
+   "level": "low",
+   "food": "Lime",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Papaya",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Fruits '→ Papaya'",
+   "level": "low",
+   "food": "Papaya",
+   "page": null,
+   "note": "Lists disagree on papaya; USDA shows no excess fructose."
+  },
+  {
+   "listName": "Plantain",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Fruits '→ Plantain'",
+   "level": "low",
+   "food": "Plantain",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Star Fruit",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Fruits '→ Starfruit'",
+   "level": "low",
+   "food": "Star Fruit",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Arugula",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Arugula'",
+   "level": "low",
+   "food": "Arugula",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Bamboo Shoots",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Bamboo shoots (raw or canned)'",
+   "level": "low",
+   "food": "Bamboo Shoots",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Bean Sprouts",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Bean sprouts'",
+   "level": "low",
+   "food": "Bean Sprouts",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Collard Greens",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Collard greens'",
+   "level": "low",
+   "food": "Collard Greens",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Kale",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Kale'",
+   "level": "low",
+   "food": "Kale",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Kohlrabi",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Kohlrabi'",
+   "level": "low",
+   "food": "Kohlrabi",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Butter Lettuce",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Lettuce'",
+   "level": "low",
+   "food": "Butter Lettuce",
+   "page": null,
+   "note": "generic 'Lettuce'"
+  },
+  {
+   "listName": "Romaine Lettuce",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Lettuce'",
+   "level": "low",
+   "food": "Romaine Lettuce",
+   "page": null,
+   "note": "generic 'Lettuce'"
+  },
+  {
+   "listName": "Parsnip",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Parsnip'",
+   "level": "low",
+   "food": "Parsnip",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Potato",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Potato'",
+   "level": "low",
+   "food": "Potato",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "White Potato",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Potato'",
+   "level": "low",
+   "food": "White Potato",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Radish",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Radish'",
+   "level": "low",
+   "food": "Radish",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Rhubarb",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Rhubarb'",
+   "level": "low",
+   "food": "Rhubarb",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Seaweed (Nori)",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Seaweed, nori'",
+   "level": "low",
+   "food": "Seaweed (Nori)",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Swiss Chard",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Swiss chard'",
+   "level": "low",
+   "food": "Swiss Chard",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Water Chestnuts",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Vegetables '→ Water chestnuts'",
+   "level": "low",
+   "food": "Water Chestnuts",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Buckwheat Flour",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Buckwheat flour'",
+   "level": "low",
+   "food": "Buckwheat Flour",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Cornstarch",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Cornstarch'",
+   "level": "low",
+   "food": "Cornstarch",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Cornmeal",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Cornmeal' / '→ Polenta'",
+   "level": "low",
+   "food": "Cornmeal",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Tapioca Flour",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Tapioca starch'",
+   "level": "low",
+   "food": "Tapioca Flour",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Teff",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Teff flour'",
+   "level": "low",
+   "food": "Teff",
+   "page": null,
+   "note": "listed as flour"
+  },
+  {
+   "listName": "Wild Rice",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Wild rice'",
+   "level": "low",
+   "food": "Wild Rice",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "White Rice",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Rice'",
+   "level": "low",
+   "food": "White Rice",
+   "page": null,
+   "note": "generic 'Rice'"
+  },
+  {
+   "listName": "Brown Rice",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Rice'",
+   "level": "low",
+   "food": "Brown Rice",
+   "page": null,
+   "note": "generic 'Rice'"
+  },
+  {
+   "listName": "Black Rice",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Grains/Flours '→ Rice'",
+   "level": "low",
+   "food": "Black Rice",
+   "page": null,
+   "note": "generic 'Rice'"
+  },
+  {
+   "listName": "Eggs",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Protein '→ Eggs'",
+   "level": "low",
+   "food": "Eggs",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Macadamia Nuts",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Protein '→ Macadamia nuts'",
+   "level": "low",
+   "food": "Macadamia Nuts",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Butter",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Dairy '→ Butter'",
+   "level": "low",
+   "food": "Butter",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Mayonnaise",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Mayonnaise'",
+   "level": "low",
+   "food": "Mayonnaise",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Mustard (prepared)",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Mustard'",
+   "level": "low",
+   "food": "Mustard (prepared)",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Olives",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Olives'",
+   "level": "low",
+   "food": "Olives",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Pickles",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Pickles'",
+   "level": "low",
+   "food": "Pickles",
+   "page": null,
+   "note": "Lists say high (likely garlic/onion or sweet pickles); VA and Ferjancic (fructans ND) say low."
+  },
+  {
+   "listName": "Soy Sauce",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Soy sauce'",
+   "level": "low",
+   "food": "Soy Sauce",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Sugar",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Sugar, stevia'",
+   "level": "low",
+   "food": "Sugar",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Stevia",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Sugar, stevia'",
+   "level": "low",
+   "food": "Stevia",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Maple Syrup",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Maple syrup'",
+   "level": "low",
+   "food": "Maple Syrup",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Green Tea",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Tea (green, white, rooibos, licorice, peppermint)'",
+   "level": "low",
+   "food": "Green Tea",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "White Tea",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Tea (green, white, ...)'",
+   "level": "low",
+   "food": "White Tea",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Vanilla",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Vanilla'",
+   "level": "low",
+   "food": "Vanilla",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Apple Cider Vinegar",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Vinegar (except balsamic)'",
+   "level": "low",
+   "food": "Apple Cider Vinegar",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Coconut Oil",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Oil (all varieties)'",
+   "level": "low",
+   "food": "Coconut Oil",
+   "page": null,
+   "note": ""
+  },
+  {
+   "listName": "Cumin",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Cumin",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Cinnamon",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Cinnamon",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Allspice",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Allspice",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Caraway Seed",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Caraway Seed",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Coriander Seed",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Coriander Seed",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Turmeric",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Turmeric",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Black Pepper",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Black Pepper",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Paprika",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Paprika",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Cloves",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Cloves",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Mustard Seed",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Mustard Seed",
+   "page": null,
+   "note": "Generic class mapping (not named individually)."
+  },
+  {
+   "listName": "Fenugreek",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Spices, except garlic and onion'",
+   "level": "low",
+   "food": "Fenugreek",
+   "page": null,
+   "note": "Generic class mapping. CONFLICT: Prichard 2016 (already on file) measured fenugreek seed fructans 1.11 + GOS 1.27 g/100 g; at spice quantities (~3.7 g) that is ~0.09 g, so both can be right."
+  },
+  {
+   "listName": "Basil",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Fresh herbs'",
+   "level": "low",
+   "food": "Basil",
+   "page": null,
+   "note": "Generic class mapping (fresh herbs)."
+  },
+  {
+   "listName": "Parsley (fresh)",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Fresh herbs'",
+   "level": "low",
+   "food": "Parsley (fresh)",
+   "page": null,
+   "note": "Generic class mapping (fresh herbs)."
+  },
+  {
+   "listName": "Cilantro (fresh)",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Fresh herbs'",
+   "level": "low",
+   "food": "Cilantro (fresh)",
+   "page": null,
+   "note": "Generic class mapping (fresh herbs)."
+  },
+  {
+   "listName": "Mint",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Fresh herbs'",
+   "level": "low",
+   "food": "Mint",
+   "page": null,
+   "note": "Generic class mapping (fresh herbs)."
+  },
+  {
+   "listName": "Rosemary",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Fresh herbs'",
+   "level": "low",
+   "food": "Rosemary",
+   "page": null,
+   "note": "Generic class mapping (fresh herbs)."
+  },
+  {
+   "listName": "Thyme",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Fresh herbs'",
+   "level": "low",
+   "food": "Thyme",
+   "page": null,
+   "note": "Generic class mapping (fresh herbs)."
+  },
+  {
+   "listName": "Oregano",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Fresh herbs'",
+   "level": "low",
+   "food": "Oregano",
+   "page": null,
+   "note": "Generic class mapping (fresh herbs)."
+  },
+  {
+   "listName": "Chives",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Fresh herbs'",
+   "level": "low",
+   "food": "Chives",
+   "page": null,
+   "note": "Generic 'fresh herbs'; chives are an allium, so founder may prefer not to rely on the generic term."
+  },
+  {
+   "listName": "Dark Chocolate / Cocoa",
+   "listCategory": "Page 5 'Low FODMAP Foods — These foods are very low in FODMAPs, so can be enjoyed in any portion size': Other '→ Cocoa powder'",
+   "level": "low",
+   "food": "Dark Chocolate / Cocoa",
+   "page": null,
+   "note": "CONTRADICTORY: the same handout lists 'Chocolate' and 'Cocoa powder' under Fructans + GOS (moderate/high) on pp. 3-4. Cocoa powder low, chocolate moderate/high."
+  },
+  {
+   "listName": "Figs",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructose: 'Figs'",
+   "level": "high",
+   "food": "Figs",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). USDA dried figs show no excess fructose."
+  },
+  {
+   "listName": "Raspberries",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructose: 'Raspberries'",
+   "level": "high",
+   "food": "Raspberries",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). Agrees with USDA excess fructose."
+  },
+  {
+   "listName": "Balsamic Vinegar",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructose: 'Balsamic vinegar'",
+   "level": "high",
+   "food": "Balsamic Vinegar",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). USDA shows fructose < glucose."
+  },
+  {
+   "listName": "Agave Syrup",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructose: 'Agave'",
+   "level": "high",
+   "food": "Agave Syrup",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Jalapeño",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructose: 'Hot peppers'",
+   "level": "high",
+   "food": "Jalapeño",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). generic 'Hot peppers'"
+  },
+  {
+   "listName": "Fresh Chili (Paprika Pepper)",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructose: 'Hot peppers'",
+   "level": "high",
+   "food": "Fresh Chili (Paprika Pepper)",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). generic 'Hot peppers'; only if the catalog item is a hot chili."
+  },
+  {
+   "listName": "Buttermilk",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Lactose: 'Buttermilk'",
+   "level": "high",
+   "food": "Buttermilk",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Cream Cheese",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Lactose: 'Cream cheese'",
+   "level": "high",
+   "food": "Cream Cheese",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Sour Cream",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Lactose: 'Sour Cream'",
+   "level": "high",
+   "food": "Sour Cream",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Avocado",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Sorbitol: 'Avocado'",
+   "level": "high",
+   "food": "Avocado",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Coconut",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Sorbitol: 'Coconut'",
+   "level": "high",
+   "food": "Coconut",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Prunes",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Sorbitol: 'Prunes (+fructans)'",
+   "level": "high",
+   "food": "Prunes",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Bok Choy",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Sorbitol: 'Bok choy'",
+   "level": "high",
+   "food": "Bok Choy",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Corn (Sweet)",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Sorbitol: 'Sweet corn'; Fructans veg: 'Corn, canned'",
+   "level": "high",
+   "food": "Corn (Sweet)",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). Lists say low; Chumpitazi lab sorbitol 0.04 g/100 g (low)."
+  },
+  {
+   "listName": "Turnip",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Sorbitol: 'Turnip'",
+   "level": "high",
+   "food": "Turnip",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Coconut Milk",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Sorbitol: 'Coconut milk'",
+   "level": "high",
+   "food": "Coconut Milk",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Coconut Water",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Sorbitol: 'Coconut water (+fructan)'",
+   "level": "high",
+   "food": "Coconut Water",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Butternut Squash",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Mannitol: 'Butternut squash (+GOS)'",
+   "level": "high",
+   "food": "Butternut Squash",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Celery",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Mannitol: 'Celery'",
+   "level": "high",
+   "food": "Celery",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Fennel",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Mannitol: 'Fennel (+fructan)'",
+   "level": "high",
+   "food": "Fennel",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Mushrooms (Shiitake)",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Mannitol: 'Mushrooms'",
+   "level": "high",
+   "food": "Mushrooms (Shiitake)",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). generic 'Mushrooms'"
+  },
+  {
+   "listName": "Sauerkraut",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Mannitol: 'Sauerkraut'",
+   "level": "high",
+   "food": "Sauerkraut",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Spelt",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans grains: 'Spelt flour and flakes'",
+   "level": "high",
+   "food": "Spelt",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Pecans",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans grains/nuts: 'Pecans'",
+   "level": "high",
+   "food": "Pecans",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Chia Seeds",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Chia seed'",
+   "level": "high",
+   "food": "Chia Seeds",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Pine Nuts",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Pine nuts'",
+   "level": "high",
+   "food": "Pine Nuts",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Sunflower Seeds",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Sunflower seeds'",
+   "level": "high",
+   "food": "Sunflower Seeds",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Kombucha",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Kombucha'",
+   "level": "high",
+   "food": "Kombucha",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Black Tea",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Tea: Black, oolong, chai'",
+   "level": "high",
+   "food": "Black Tea",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low) — portion/strength dependent."
+  },
+  {
+   "listName": "Hemp Milk",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Hemp milk'",
+   "level": "high",
+   "food": "Hemp Milk",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Buckwheat",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Buckwheat kernels'",
+   "level": "high",
+   "food": "Buckwheat",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). Lists say low; Pejcz 2024 cooked groats fructans ~0.05-0.07 g/100 g (low)."
+  },
+  {
+   "listName": "Chamomile Tea",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Chamomile tea'",
+   "level": "high",
+   "food": "Chamomile Tea",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Tofu",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans: 'Tofu'",
+   "level": "high",
+   "food": "Tofu",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Dates",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Dates'",
+   "level": "high",
+   "food": "Dates",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Cantaloupe",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Cantaloupe and honeydew'",
+   "level": "high",
+   "food": "Cantaloupe",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Honeydew",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Cantaloupe and honeydew'",
+   "level": "high",
+   "food": "Honeydew",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Cranberries",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Cranberries'",
+   "level": "high",
+   "food": "Cranberries",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Grapefruit",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Grapefruit'",
+   "level": "high",
+   "food": "Grapefruit",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Passion Fruit",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Passionfruit'",
+   "level": "high",
+   "food": "Passion Fruit",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Persimmon",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Persimmon'",
+   "level": "high",
+   "food": "Persimmon",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Pomegranate",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Pomegranate'",
+   "level": "high",
+   "food": "Pomegranate",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Raisins",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Raisins, currants'",
+   "level": "high",
+   "food": "Raisins",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Currants",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Raisins, currants'",
+   "level": "high",
+   "food": "Currants",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Brussels Sprouts",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Brussels sprouts'",
+   "level": "high",
+   "food": "Brussels Sprouts",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Cabbage (Red)",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Cabbage, red/savoy/Napa'",
+   "level": "high",
+   "food": "Cabbage (Red)",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Edamame",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Edamame'",
+   "level": "high",
+   "food": "Edamame",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Spinach",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Spinach'",
+   "level": "high",
+   "food": "Spinach",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low) and with Chumpitazi lab (0.14 g/100 g fructans -> low at 95 g)."
+  },
+  {
+   "listName": "Ketchup",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans veg/fruit: 'Ketchup, tomato paste'",
+   "level": "high",
+   "food": "Ketchup",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Shallot",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans garlic/onions: 'Shallots'",
+   "level": "high",
+   "food": "Shallot",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Green Onion",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans garlic/onions: 'Scallions'",
+   "level": "high",
+   "food": "Green Onion",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). Page 5 lists 'Scallions, green parts only' as LOW; whole scallion is moderate/high."
+  },
+  {
+   "listName": "Garlic Powder",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans garlic/onions: 'Garlic powder'",
+   "level": "high",
+   "food": "Garlic Powder",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Barley",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Barley'",
+   "level": "high",
+   "food": "Barley",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Almonds",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Almonds'",
+   "level": "high",
+   "food": "Almonds",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Lima Beans",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Butter beans'",
+   "level": "high",
+   "food": "Lima Beans",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). butter beans = lima beans"
+  },
+  {
+   "listName": "Chickpeas",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Chickpeas'",
+   "level": "high",
+   "food": "Chickpeas",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Flaxseed",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Flaxseed'",
+   "level": "high",
+   "food": "Flaxseed",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Hazelnuts",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Hazelnuts'",
+   "level": "high",
+   "food": "Hazelnuts",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Black-Eyed Peas",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Black eyed peas'",
+   "level": "high",
+   "food": "Black-Eyed Peas",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Hemp Seeds",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Hemp seeds'",
+   "level": "high",
+   "food": "Hemp Seeds",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Almond Butter",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Almond butter'",
+   "level": "high",
+   "food": "Almond Butter",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Brazil Nuts",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': GOS: 'Brazil nuts'",
+   "level": "high",
+   "food": "Brazil Nuts",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Beet",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Beets'",
+   "level": "high",
+   "food": "Beet",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Spaghetti Squash",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Spaghetti squash'",
+   "level": "high",
+   "food": "Spaghetti Squash",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Wheat",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Whole wheat flour'",
+   "level": "high",
+   "food": "Wheat",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Oats",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Oatmeal'",
+   "level": "high",
+   "food": "Oats",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Mung Beans",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Mung beans'",
+   "level": "high",
+   "food": "Mung Beans",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Black Beans",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Black beans'",
+   "level": "high",
+   "food": "Black Beans",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Navy Beans",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Navy beans'",
+   "level": "high",
+   "food": "Navy Beans",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Pinto Beans",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Pinto beans'",
+   "level": "high",
+   "food": "Pinto Beans",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Kidney Beans",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Kidney beans'",
+   "level": "high",
+   "food": "Kidney Beans",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Split Peas",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Split peas'",
+   "level": "high",
+   "food": "Split Peas",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Tempeh",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Tempeh'",
+   "level": "high",
+   "food": "Tempeh",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Corn Tortillas",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Corn tortilla'",
+   "level": "high",
+   "food": "Corn Tortillas",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  },
+  {
+   "listName": "Dark Chocolate / Cocoa",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Chocolate', 'Cocoa powder'",
+   "level": "high",
+   "food": "Dark Chocolate / Cocoa",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). Same handout also lists cocoa powder as low (p. 5)."
+  },
+  {
+   "listName": "Oat Milk",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Oat milk'",
+   "level": "high",
+   "food": "Oat Milk",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high)."
+  },
+  {
+   "listName": "Amaranth",
+   "listCategory": "Pages 2-4 'Moderate and High FODMAP Foods by Category': Fructans + GOS: 'Amaranth flour'",
+   "level": "high",
+   "food": "Amaranth",
+   "page": null,
+   "note": "VA lists it as 'moderate or high' (portion-dependent; the handout does not separate moderate from high). DISAGREES with lists (low)."
+  }
+ ]
+}

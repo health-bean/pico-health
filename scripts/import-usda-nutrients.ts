@@ -14,7 +14,7 @@
  * (missing is not zero). Lactose counts toward ratings. Excess fructose is
  * stored as an admin cross-check only: it's fructose minus glucose, a small
  * difference of two averaged numbers, and on USDA data it wrongly makes
- * grapes, kiwi and berries high (Monash's lab rates them low).
+ * grapes, kiwi and berries high (published lab tests rate them low).
  * Safe to re-run. Dry run by default.
  */
 import { readFileSync, existsSync } from "fs";

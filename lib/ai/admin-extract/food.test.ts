@@ -38,7 +38,7 @@ describe("handleUpdateFoodTriggers provenance", () => {
     const result = (await handleUpdateFoodTriggers({
       food_name: "Spinach",
       updates: { histamine: "high", oxalate: "very_high" },
-      sources: { histamine: { source: "SIGHI" } },
+      sources: { histamine: { source: "Sánchez-Pérez 2018" } },
     } as UpdateFoodTriggersInput)) as { error?: string };
 
     expect(result.error).toContain("oxalate");
@@ -69,7 +69,7 @@ describe("handleUpdateFoodTriggers provenance", () => {
             foodId: "f-1",
             oxalate: "low",
             histamine: "low",
-            sources: { fodmap: { source: "Monash" } },
+            sources: { fodmap: { source: "NIH (NIDDK)" } },
             reviewStatus: "founder_set",
           },
         ])
@@ -79,7 +79,7 @@ describe("handleUpdateFoodTriggers provenance", () => {
     const result = (await handleUpdateFoodTriggers({
       food_name: "Spinach",
       updates: { histamine: "high", oxalate: "very_high" },
-      sources: { default: { source: "SIGHI", ref: "list 2024" } },
+      sources: { default: { source: "Sánchez-Pérez 2018", ref: "Table 2" } },
     } as UpdateFoodTriggersInput)) as { success?: boolean };
 
     expect(result.success).toBe(true);
@@ -90,9 +90,9 @@ describe("handleUpdateFoodTriggers provenance", () => {
         reviewStatus: "ai_proposed",
         updatedAt: expect.any(Date),
         sources: {
-          fodmap: { source: "Monash" },
-          histamine: { source: "SIGHI", ref: "list 2024" },
-          oxalate: { source: "SIGHI", ref: "list 2024" },
+          fodmap: { source: "NIH (NIDDK)" },
+          histamine: { source: "Sánchez-Pérez 2018", ref: "Table 2" },
+          oxalate: { source: "Sánchez-Pérez 2018", ref: "Table 2" },
         },
       })
     );
@@ -109,7 +109,7 @@ describe("handleUpdateFoodTriggers provenance", () => {
     await handleUpdateFoodTriggers({
       food_name: "Spinach",
       updates: { histamine: "high" },
-      sources: { histamine: { source: "SIGHI" } },
+      sources: { histamine: { source: "Sánchez-Pérez 2018" } },
     } as UpdateFoodTriggersInput);
 
     const setArg = setMock.mock.calls[0][0] as Record<string, unknown>;
@@ -126,7 +126,7 @@ describe("handleUpdateFoodTriggers provenance", () => {
     await handleUpdateFoodTriggers({
       food_name: "Spinach",
       updates: { histamine: "high" },
-      sources: { histamine: { source: "SIGHI" } },
+      sources: { histamine: { source: "Sánchez-Pérez 2018" } },
     } as UpdateFoodTriggersInput);
 
     expect(valuesMock).toHaveBeenCalledWith(
@@ -134,7 +134,7 @@ describe("handleUpdateFoodTriggers provenance", () => {
         foodId: "f-1",
         histamine: "high",
         reviewStatus: "ai_proposed",
-        sources: { histamine: { source: "SIGHI" } },
+        sources: { histamine: { source: "Sánchez-Pérez 2018" } },
       })
     );
   });
@@ -159,7 +159,7 @@ describe("handleAddFood provenance", () => {
 
     const result = (await handleAddFood({
       ...baseInput,
-      sources: { histamine: { source: "SIGHI" } },
+      sources: { histamine: { source: "Sánchez-Pérez 2018" } },
     } as AddFoodInput)) as { error?: string };
 
     expect(result.error).toContain("fodmap");
@@ -183,8 +183,8 @@ describe("handleAddFood provenance", () => {
     const result = (await handleAddFood({
       ...baseInput,
       sources: {
-        histamine: { source: "SIGHI", ref: "0-3 scale" },
-        default: { source: "Monash FODMAP" },
+        histamine: { source: "Sánchez-Pérez 2018", ref: "Table 2" },
+        default: { source: "NIH (NIDDK)" },
       },
     } as AddFoodInput)) as { success?: boolean };
 
@@ -194,8 +194,8 @@ describe("handleAddFood provenance", () => {
         foodId: "f-9",
         reviewStatus: "ai_proposed",
         sources: {
-          histamine: { source: "SIGHI", ref: "0-3 scale" },
-          fodmap: { source: "Monash FODMAP" },
+          histamine: { source: "Sánchez-Pérez 2018", ref: "Table 2" },
+          fodmap: { source: "NIH (NIDDK)" },
         },
       })
     );

@@ -85,222 +85,129 @@ interface FoodDef {
   name: string;
   subcategory: string;
   isCommon: boolean;
-  trigger: {
-    oxalate?: string;
-    histamine?: string;
-    lectin?: string;
-    nightshade?: boolean;
-    fodmap?: string;
-    salicylate?: string;
-    amines?: string;
-    glutamates?: string;
-    sulfites?: string;
-    goitrogens?: string;
-    purines?: string;
-    phytoestrogens?: string;
-    phytates?: string;
-    tyramine?: string;
-  };
+  nightshade?: boolean;
 }
 
-// Sources:
-// - Histamine: SIGHI (Swiss Interest Group Histamine Intolerance) Food Compatibility List
-// - Oxalate: Harvard T.H. Chan School of Public Health / The Kidney Dietitian (Melanie Betz MS, RD)
-// - FODMAP: Monash University Low FODMAP Diet
-// - Lectin: Dr. Steven Gundry / The Plant Paradox
-// - AIP: Dr. Sarah Ballantyne / The Paleo Mom
+// Dev-only catalog: names and categories, no trigger ratings. Ratings come
+// only from cited lab results (lib/food-data), never from this file.
+// Nightshade is botanical family membership (Solanaceae), not a rating.
 const FOODS: FoodDef[] = [
   // ── Vegetables ──────────────────────────────────────────────────────
-  // Sources: Spinach oxalate=755mg/serving (Harvard), histamine SIGHI 2-3
-  { name: "Spinach", subcategory: "Leafy Greens", isCommon: true, trigger: { oxalate: "very_high", histamine: "high", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", goitrogens: "low", phytates: "moderate" } },
-  // Kale oxalate=2mg/cup (Harvard), goitrogens high (cruciferous)
-  { name: "Kale", subcategory: "Leafy Greens", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", goitrogens: "high" } },
-  // Broccoli histamine SIGHI 1, FODMAP moderate at 75g (Monash)
-  { name: "Broccoli", subcategory: "Cruciferous", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "low", goitrogens: "moderate" } },
-  // Cauliflower FODMAP high (mannitol, Monash)
-  { name: "Cauliflower", subcategory: "Cruciferous", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low", goitrogens: "moderate" } },
-  // Sweet potato oxalate=28mg/cup (Harvard moderate), FODMAP moderate at 75g (Monash mannitol)
-  { name: "Sweet Potato", subcategory: "Root Vegetables", isCommon: true, trigger: { oxalate: "moderate", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "low" } },
-  { name: "Carrot", subcategory: "Root Vegetables", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate" } },
-  // Tomato: SIGHI 3 (very_high histamine + liberator), oxalate=7mg (low, Harvard), lectin high (nightshade)
-  { name: "Tomato", subcategory: "Nightshades", isCommon: true, trigger: { oxalate: "low", histamine: "very_high", lectin: "high", nightshade: true, fodmap: "low", salicylate: "high", glutamates: "high", amines: "moderate" } },
-  // Bell pepper: SIGHI 0 (low histamine), FODMAP low at 75g (Monash)
-  { name: "Bell Pepper", subcategory: "Nightshades", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "moderate", nightshade: true, fodmap: "low", salicylate: "high" } },
-  // Eggplant: SIGHI 2-3, oxalate=11mg (moderate), lectin moderate (nightshade)
-  { name: "Eggplant", subcategory: "Nightshades", isCommon: true, trigger: { oxalate: "moderate", histamine: "high", lectin: "moderate", nightshade: true, fodmap: "low", salicylate: "high" } },
-  { name: "Zucchini", subcategory: "Other Fresh Vegetables", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
-  // Onion: FODMAP very high in fructans (Monash)
-  { name: "Onion", subcategory: "Other Fresh Vegetables", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low", sulfites: "low" } },
-  // Garlic: SIGHI 1 (moderate histamine), FODMAP extremely high in fructans (Monash)
-  { name: "Garlic", subcategory: "Other Fresh Vegetables", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "high", salicylate: "moderate" } },
-  // Asparagus: FODMAP high above 42g (Monash fructans)
-  { name: "Asparagus", subcategory: "Other Fresh Vegetables", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "low", purines: "moderate" } },
-  // Celery: oxalate=3-5mg (low, Harvard), FODMAP moderate (Monash mannitol)
-  { name: "Celery", subcategory: "Other Fresh Vegetables", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "high" } },
-  { name: "Cucumber", subcategory: "Other Fresh Vegetables", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate" } },
-  // Beet: oxalate=76mg/serving (high, Harvard), FODMAP high >60g (Monash fructans/GOS)
-  { name: "Beet", subcategory: "Root Vegetables", isCommon: true, trigger: { oxalate: "high", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low" } },
-  { name: "Cabbage", subcategory: "Cruciferous", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "low", goitrogens: "moderate" } },
-  // Brussels sprouts: SIGHI 1, FODMAP moderate (Monash fructans)
-  { name: "Brussels Sprouts", subcategory: "Cruciferous", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "moderate", goitrogens: "moderate" } },
-  // Artichoke: FODMAP very high (Monash fructans)
-  { name: "Artichoke", subcategory: "Other Fresh Vegetables", isCommon: false, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low" } },
-  // Avocado: oxalate=19mg (moderate, Harvard), FODMAP moderate (sorbitol, low at 1/8 fruit, Monash)
-  { name: "Avocado", subcategory: "Other Fresh Vegetables", isCommon: true, trigger: { oxalate: "moderate", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "high", amines: "moderate", tyramine: "moderate" } },
-  // Potato: nightshade, high lectin, FODMAP low (Monash), oxalate low
-  { name: "Potato", subcategory: "Nightshades", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "high", nightshade: true, fodmap: "low", salicylate: "low" } },
-  // Lettuce: all levels low (SIGHI 0, Harvard <5mg, Monash freely low)
-  { name: "Lettuce", subcategory: "Leafy Greens", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
-  // Mushrooms: SIGHI 1-2, FODMAP high mannitol (Monash)
-  { name: "Mushrooms", subcategory: "Other Fresh Vegetables", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low" } },
-  // Bok Choy: FODMAP low (Monash), goitrogens moderate (cruciferous)
-  { name: "Bok Choy", subcategory: "Cruciferous", isCommon: false, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", goitrogens: "moderate" } },
-  // Fennel: FODMAP high (Monash fructans)
-  { name: "Fennel", subcategory: "Other Fresh Vegetables", isCommon: false, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "moderate" } },
-  // Leeks: FODMAP high white part (Monash fructans), green part is low
-  { name: "Leeks", subcategory: "Other Fresh Vegetables", isCommon: false, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low" } },
+  { name: "Spinach", subcategory: "Leafy Greens", isCommon: true },
+  { name: "Kale", subcategory: "Leafy Greens", isCommon: true },
+  { name: "Broccoli", subcategory: "Cruciferous", isCommon: true },
+  { name: "Cauliflower", subcategory: "Cruciferous", isCommon: true },
+  { name: "Sweet Potato", subcategory: "Root Vegetables", isCommon: true },
+  { name: "Carrot", subcategory: "Root Vegetables", isCommon: true },
+  { name: "Tomato", subcategory: "Nightshades", isCommon: true, nightshade: true },
+  { name: "Bell Pepper", subcategory: "Nightshades", isCommon: true, nightshade: true },
+  { name: "Eggplant", subcategory: "Nightshades", isCommon: true, nightshade: true },
+  { name: "Zucchini", subcategory: "Other Fresh Vegetables", isCommon: true },
+  { name: "Onion", subcategory: "Other Fresh Vegetables", isCommon: true },
+  { name: "Garlic", subcategory: "Other Fresh Vegetables", isCommon: true },
+  { name: "Asparagus", subcategory: "Other Fresh Vegetables", isCommon: true },
+  { name: "Celery", subcategory: "Other Fresh Vegetables", isCommon: true },
+  { name: "Cucumber", subcategory: "Other Fresh Vegetables", isCommon: true },
+  { name: "Beet", subcategory: "Root Vegetables", isCommon: true },
+  { name: "Cabbage", subcategory: "Cruciferous", isCommon: true },
+  { name: "Brussels Sprouts", subcategory: "Cruciferous", isCommon: true },
+  { name: "Artichoke", subcategory: "Other Fresh Vegetables", isCommon: false },
+  { name: "Avocado", subcategory: "Other Fresh Vegetables", isCommon: true },
+  { name: "Potato", subcategory: "Nightshades", isCommon: true, nightshade: true },
+  { name: "Lettuce", subcategory: "Leafy Greens", isCommon: true },
+  { name: "Mushrooms", subcategory: "Other Fresh Vegetables", isCommon: true },
+  { name: "Bok Choy", subcategory: "Cruciferous", isCommon: false },
+  { name: "Fennel", subcategory: "Other Fresh Vegetables", isCommon: false },
+  { name: "Leeks", subcategory: "Other Fresh Vegetables", isCommon: false },
 
   // ── Fruits ──────────────────────────────────────────────────────────
-  // Blueberries: FODMAP moderate (Monash, low at 40g)
-  { name: "Blueberries", subcategory: "Berries", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "high" } },
-  // Strawberries: SIGHI 2-3 histamine liberator, oxalate=4mg (low, Harvard), FODMAP low (Monash)
-  { name: "Strawberries", subcategory: "Berries", isCommon: true, trigger: { oxalate: "low", histamine: "high", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  // Raspberries: oxalate=48mg/cup (high, Harvard), FODMAP low (Monash)
-  { name: "Raspberries", subcategory: "Berries", isCommon: true, trigger: { oxalate: "high", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  { name: "Blackberries", subcategory: "Berries", isCommon: true, trigger: { oxalate: "moderate", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  // Banana: FODMAP moderate ripe (Monash fructans increase with ripeness), unripe is low
-  { name: "Banana", subcategory: "Tropical", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "moderate", nightshade: false, fodmap: "moderate", salicylate: "low", amines: "moderate", tyramine: "moderate" } },
-  // Apple: FODMAP high (Monash fructose + sorbitol)
-  { name: "Apple", subcategory: "Pome Fruits", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "moderate" } },
-  // Orange: SIGHI 2 histamine liberator (citrus), FODMAP low (Monash)
-  { name: "Orange", subcategory: "Citrus", isCommon: true, trigger: { oxalate: "low", histamine: "high", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate", amines: "low" } },
-  // Lemon: SIGHI 1 (moderate, mild citrus liberator), FODMAP low (Monash)
-  { name: "Lemon", subcategory: "Citrus", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
-  // Mango: SIGHI 1 (moderate), FODMAP high (Monash fructose)
-  { name: "Mango", subcategory: "Tropical", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "high", salicylate: "high" } },
-  // Pineapple: SIGHI 2-3 histamine liberator, FODMAP low (Monash)
-  { name: "Pineapple", subcategory: "Tropical", isCommon: true, trigger: { oxalate: "low", histamine: "high", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate", amines: "moderate" } },
-  // Grapes: FODMAP low (Monash)
-  { name: "Grapes", subcategory: "Berries", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  // Watermelon: FODMAP high (Monash fructose + fructans + mannitol)
-  { name: "Watermelon", subcategory: "Tropical", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low" } },
-  // Peach: FODMAP moderate (Monash sorbitol), SIGHI 0
-  { name: "Peach", subcategory: "Stone Fruits", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "moderate", amines: "low" } },
-  // Pear: FODMAP high (Monash fructose + sorbitol)
-  { name: "Pear", subcategory: "Pome Fruits", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low" } },
-  // Grapefruit: SIGHI 2 histamine liberator (citrus)
-  { name: "Grapefruit", subcategory: "Citrus", isCommon: true, trigger: { oxalate: "low", histamine: "high", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate", amines: "moderate" } },
-  // Coconut: FODMAP moderate (Monash sorbitol in desiccated)
-  { name: "Coconut", subcategory: "Tropical", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "moderate" } },
+  { name: "Blueberries", subcategory: "Berries", isCommon: true },
+  { name: "Strawberries", subcategory: "Berries", isCommon: true },
+  { name: "Raspberries", subcategory: "Berries", isCommon: true },
+  { name: "Blackberries", subcategory: "Berries", isCommon: true },
+  { name: "Banana", subcategory: "Tropical", isCommon: true },
+  { name: "Apple", subcategory: "Pome Fruits", isCommon: true },
+  { name: "Orange", subcategory: "Citrus", isCommon: true },
+  { name: "Lemon", subcategory: "Citrus", isCommon: true },
+  { name: "Mango", subcategory: "Tropical", isCommon: true },
+  { name: "Pineapple", subcategory: "Tropical", isCommon: true },
+  { name: "Grapes", subcategory: "Berries", isCommon: true },
+  { name: "Watermelon", subcategory: "Tropical", isCommon: true },
+  { name: "Peach", subcategory: "Stone Fruits", isCommon: true },
+  { name: "Pear", subcategory: "Pome Fruits", isCommon: true },
+  { name: "Grapefruit", subcategory: "Citrus", isCommon: true },
+  { name: "Coconut", subcategory: "Tropical", isCommon: true },
 
   // ── Meat & Poultry ──────────────────────────────────────────────────
-  // All fresh meats: SIGHI 0 (low histamine when fresh). Histamine rises with storage/aging.
-  { name: "Chicken Breast", subcategory: "Poultry", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", purines: "moderate" } },
-  // Ground beef: SIGHI 0-1 when fresh (low), purines high
-  { name: "Ground Beef", subcategory: "Red Meat", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", purines: "high", amines: "low" } },
-  { name: "Turkey", subcategory: "Poultry", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", purines: "moderate" } },
-  // Lamb: SIGHI 0-1 when fresh
-  { name: "Lamb", subcategory: "Red Meat", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", purines: "high" } },
-  // Pork: SIGHI 0-1 when fresh (processed pork like bacon/ham is HIGH)
-  { name: "Pork", subcategory: "Red Meat", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", purines: "moderate", amines: "low" } },
-  { name: "Eggs", subcategory: "Poultry", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", sulfites: "low" } },
+  { name: "Chicken Breast", subcategory: "Poultry", isCommon: true },
+  { name: "Ground Beef", subcategory: "Red Meat", isCommon: true },
+  { name: "Turkey", subcategory: "Poultry", isCommon: true },
+  { name: "Lamb", subcategory: "Red Meat", isCommon: true },
+  { name: "Pork", subcategory: "Red Meat", isCommon: true },
+  { name: "Eggs", subcategory: "Poultry", isCommon: true },
 
   // ── Fish & Seafood ──────────────────────────────────────────────────
-  // Salmon: SIGHI 0-1 fresh/frozen (moderate), canned/smoked is high
-  { name: "Salmon", subcategory: "Saltwater Fish", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "low", purines: "moderate", amines: "moderate" } },
-  // Tuna: SIGHI 3 (very_high), especially canned — scombroid fish
-  { name: "Tuna", subcategory: "Saltwater Fish", isCommon: true, trigger: { oxalate: "low", histamine: "very_high", lectin: "low", nightshade: false, fodmap: "low", purines: "high", amines: "high" } },
-  // Shrimp: SIGHI 2 (histamine liberator)
-  { name: "Shrimp", subcategory: "Shellfish", isCommon: true, trigger: { oxalate: "low", histamine: "high", lectin: "low", nightshade: false, fodmap: "low", purines: "high" } },
-  // Sardines: SIGHI 3 (always canned, very_high)
-  { name: "Sardines", subcategory: "Saltwater Fish", isCommon: false, trigger: { oxalate: "low", histamine: "very_high", lectin: "low", nightshade: false, fodmap: "low", purines: "high", amines: "high" } },
-  { name: "Cod", subcategory: "Saltwater Fish", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", purines: "moderate" } },
+  { name: "Salmon", subcategory: "Saltwater Fish", isCommon: true },
+  { name: "Tuna", subcategory: "Saltwater Fish", isCommon: true },
+  { name: "Shrimp", subcategory: "Shellfish", isCommon: true },
+  { name: "Sardines", subcategory: "Saltwater Fish", isCommon: false },
+  { name: "Cod", subcategory: "Saltwater Fish", isCommon: true },
 
   // ── Dairy & Alternatives ────────────────────────────────────────────
-  // Milk: FODMAP high lactose (Monash)
-  { name: "Whole Milk", subcategory: "Fresh Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "low" } },
-  { name: "Butter", subcategory: "Fresh Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
-  // Cheddar: SIGHI 3 (very_high, aged cheese), tyramine high
-  { name: "Cheddar Cheese", subcategory: "Fermented Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "very_high", lectin: "low", nightshade: false, fodmap: "low", tyramine: "high", amines: "high" } },
-  // Yogurt: SIGHI 2 (high, fermented), FODMAP moderate (Monash lactose)
-  { name: "Yogurt", subcategory: "Fermented Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "high", lectin: "low", nightshade: false, fodmap: "moderate", tyramine: "moderate", amines: "moderate" } },
-  { name: "Cream", subcategory: "Fresh Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "low" } },
-  { name: "Goat Cheese", subcategory: "Fermented Dairy", isCommon: false, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "low", tyramine: "moderate" } },
-  { name: "Ghee", subcategory: "Fresh Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
-  // Parmesan: SIGHI 3 (very aged), FODMAP low (negligible lactose, Monash)
-  { name: "Parmesan", subcategory: "Fermented Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "very_high", lectin: "low", nightshade: false, fodmap: "low", tyramine: "high", amines: "high" } },
-  // Mozzarella: fresh = low histamine, FODMAP low (Monash)
-  { name: "Mozzarella", subcategory: "Fresh Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
-  // Cream Cheese: FODMAP moderate (Monash lactose)
-  { name: "Cream Cheese", subcategory: "Fresh Dairy", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "moderate", salicylate: "low" } },
+  { name: "Whole Milk", subcategory: "Fresh Dairy", isCommon: true },
+  { name: "Butter", subcategory: "Fresh Dairy", isCommon: true },
+  { name: "Cheddar Cheese", subcategory: "Fermented Dairy", isCommon: true },
+  { name: "Yogurt", subcategory: "Fermented Dairy", isCommon: true },
+  { name: "Cream", subcategory: "Fresh Dairy", isCommon: true },
+  { name: "Goat Cheese", subcategory: "Fermented Dairy", isCommon: false },
+  { name: "Ghee", subcategory: "Fresh Dairy", isCommon: true },
+  { name: "Parmesan", subcategory: "Fermented Dairy", isCommon: true },
+  { name: "Mozzarella", subcategory: "Fresh Dairy", isCommon: true },
+  { name: "Cream Cheese", subcategory: "Fresh Dairy", isCommon: true },
 
   // ── Grains & Starches ───────────────────────────────────────────────
-  // White rice: FODMAP low (Monash), lectin low (hull removed)
-  { name: "White Rice", subcategory: "Refined Grains", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", phytates: "low" } },
-  // Brown rice: oxalate=13mg (moderate, Harvard), lectin moderate (hull), histamine SIGHI 1
-  { name: "Brown Rice", subcategory: "Whole Grains", isCommon: true, trigger: { oxalate: "moderate", histamine: "low", lectin: "moderate", nightshade: false, fodmap: "low", salicylate: "low", phytates: "moderate" } },
-  // Oats: oxalate=14mg (moderate, Harvard), histamine SIGHI 0, FODMAP moderate (Monash)
-  { name: "Oats", subcategory: "Whole Grains", isCommon: true, trigger: { oxalate: "moderate", histamine: "low", lectin: "moderate", nightshade: false, fodmap: "moderate", salicylate: "low", phytates: "moderate", goitrogens: "low" } },
-  // Quinoa: oxalate=61mg (very_high, Harvard!), FODMAP low (Monash)
-  { name: "Quinoa", subcategory: "Gluten-Free Grains", isCommon: true, trigger: { oxalate: "very_high", histamine: "low", lectin: "moderate", nightshade: false, fodmap: "low", salicylate: "low", phytates: "moderate" } },
-  // Bread (Wheat): histamine SIGHI 1 (moderate), FODMAP high fructans (Monash), lectin high (WGA)
-  { name: "Bread (Wheat)", subcategory: "Refined Grains", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "high", nightshade: false, fodmap: "high", salicylate: "low", phytates: "moderate", glutamates: "low" } },
-  // Pasta: histamine SIGHI 1 (moderate), FODMAP high (Monash wheat fructans)
-  { name: "Pasta", subcategory: "Refined Grains", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "high", nightshade: false, fodmap: "high", salicylate: "low", phytates: "low" } },
-  // Corn: lectin high, FODMAP moderate (Monash GOS + sorbitol at 1/2 cob)
-  { name: "Corn", subcategory: "Whole Grains", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "high", nightshade: false, fodmap: "moderate", salicylate: "low" } },
+  { name: "White Rice", subcategory: "Refined Grains", isCommon: true },
+  { name: "Brown Rice", subcategory: "Whole Grains", isCommon: true },
+  { name: "Oats", subcategory: "Whole Grains", isCommon: true },
+  { name: "Quinoa", subcategory: "Gluten-Free Grains", isCommon: true },
+  { name: "Bread (Wheat)", subcategory: "Refined Grains", isCommon: true },
+  { name: "Pasta", subcategory: "Refined Grains", isCommon: true },
+  { name: "Corn", subcategory: "Whole Grains", isCommon: true },
 
   // ── Nuts & Seeds ────────────────────────────────────────────────────
-  // Almonds: oxalate=122mg/oz (very_high, Harvard), histamine SIGHI 1 (moderate), FODMAP moderate at 10 nuts (Monash)
-  { name: "Almonds", subcategory: "Tree Nuts", isCommon: true, trigger: { oxalate: "very_high", histamine: "moderate", lectin: "moderate", nightshade: false, fodmap: "moderate", salicylate: "moderate", phytates: "high" } },
-  // Walnuts: oxalate=31mg/oz (high, Harvard), histamine SIGHI 2 (high)
-  { name: "Walnuts", subcategory: "Tree Nuts", isCommon: true, trigger: { oxalate: "high", histamine: "high", lectin: "moderate", nightshade: false, fodmap: "low", salicylate: "high", phytates: "high" } },
-  // Cashews: oxalate=49mg/oz (high, Harvard), FODMAP high GOS (Monash)
-  { name: "Cashews", subcategory: "Tree Nuts", isCommon: true, trigger: { oxalate: "high", histamine: "moderate", lectin: "moderate", nightshade: false, fodmap: "high", salicylate: "low", phytates: "moderate" } },
-  // Macadamia: low across the board, FODMAP low (Monash)
-  { name: "Macadamia Nuts", subcategory: "Tree Nuts", isCommon: false, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", phytates: "low" } },
-  // Pecans: oxalate low, FODMAP low (Monash)
-  { name: "Pecans", subcategory: "Tree Nuts", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate", phytates: "moderate" } },
-  // Pistachios: FODMAP high (Monash fructans + GOS)
-  { name: "Pistachios", subcategory: "Tree Nuts", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "high", salicylate: "moderate", phytates: "moderate" } },
-  { name: "Pumpkin Seeds", subcategory: "Seeds", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", phytates: "moderate" } },
-  // Sunflower seeds: SIGHI 1-2 (moderate, histamine liberator)
-  { name: "Sunflower Seeds", subcategory: "Seeds", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", phytates: "moderate" } },
-  { name: "Flaxseed", subcategory: "Seeds", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", phytates: "moderate", phytoestrogens: "high" } },
-  { name: "Chia Seeds", subcategory: "Seeds", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", phytates: "moderate" } },
-  // Peanuts: oxalate=27mg (high, Harvard), histamine SIGHI 2 (high), lectin high (legume)
-  { name: "Peanuts", subcategory: "Nut Butters", isCommon: true, trigger: { oxalate: "high", histamine: "high", lectin: "high", nightshade: false, fodmap: "low", salicylate: "low", phytates: "high", amines: "moderate" } },
-  // Hemp seeds: low across the board
-  { name: "Hemp Seeds", subcategory: "Seeds", isCommon: false, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low", phytates: "low" } },
+  { name: "Almonds", subcategory: "Tree Nuts", isCommon: true },
+  { name: "Walnuts", subcategory: "Tree Nuts", isCommon: true },
+  { name: "Cashews", subcategory: "Tree Nuts", isCommon: true },
+  { name: "Macadamia Nuts", subcategory: "Tree Nuts", isCommon: false },
+  { name: "Pecans", subcategory: "Tree Nuts", isCommon: true },
+  { name: "Pistachios", subcategory: "Tree Nuts", isCommon: true },
+  { name: "Pumpkin Seeds", subcategory: "Seeds", isCommon: true },
+  { name: "Sunflower Seeds", subcategory: "Seeds", isCommon: true },
+  { name: "Flaxseed", subcategory: "Seeds", isCommon: true },
+  { name: "Chia Seeds", subcategory: "Seeds", isCommon: true },
+  { name: "Peanuts", subcategory: "Nut Butters", isCommon: true },
+  { name: "Hemp Seeds", subcategory: "Seeds", isCommon: false },
 
   // ── Fats & Oils ─────────────────────────────────────────────────────
-  { name: "Olive Oil", subcategory: "Cooking Oils", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  { name: "Coconut Oil", subcategory: "Cooking Oils", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
-  { name: "Avocado Oil", subcategory: "Cooking Oils", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate" } },
-  { name: "MCT Oil", subcategory: "Other Fats", isCommon: false, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
+  { name: "Olive Oil", subcategory: "Cooking Oils", isCommon: true },
+  { name: "Coconut Oil", subcategory: "Cooking Oils", isCommon: true },
+  { name: "Avocado Oil", subcategory: "Cooking Oils", isCommon: true },
+  { name: "MCT Oil", subcategory: "Other Fats", isCommon: false },
 
   // ── Herbs, Spices & Condiments ──────────────────────────────────────
-  // Turmeric: oxalate high at ~10mg/tsp (Harvard), SIGHI 0
-  { name: "Turmeric", subcategory: "Dried Spices", isCommon: true, trigger: { oxalate: "high", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  // Ginger: SIGHI 1 (moderate histamine), oxalate low (1.6mg/day, Harvard)
-  { name: "Ginger", subcategory: "Dried Spices", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  // Cinnamon: oxalate low (very low soluble), SIGHI 0
-  { name: "Cinnamon", subcategory: "Dried Spices", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  // Black pepper: SIGHI 2 (high histamine), oxalate moderate
-  { name: "Black Pepper", subcategory: "Dried Spices", isCommon: true, trigger: { oxalate: "moderate", histamine: "high", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate" } },
-  { name: "Salt", subcategory: "Dried Spices", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "low" } },
-  { name: "Rosemary", subcategory: "Fresh Herbs", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  { name: "Basil", subcategory: "Fresh Herbs", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  { name: "Oregano", subcategory: "Dried Spices", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "high" } },
-  { name: "Cumin", subcategory: "Dried Spices", isCommon: true, trigger: { oxalate: "low", histamine: "low", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate" } },
-  // Garlic powder: FODMAP high fructans (Monash, same as fresh garlic)
-  { name: "Garlic Powder", subcategory: "Dried Spices", isCommon: true, trigger: { oxalate: "low", histamine: "moderate", lectin: "low", nightshade: false, fodmap: "high", salicylate: "moderate" } },
-  // Apple cider vinegar: SIGHI 3 (very_high, all vinegars)
-  { name: "Apple Cider Vinegar", subcategory: "Vinegars & Fermented", isCommon: true, trigger: { oxalate: "low", histamine: "very_high", lectin: "low", nightshade: false, fodmap: "low", salicylate: "moderate", amines: "moderate", sulfites: "moderate" } },
-  // Soy sauce: SIGHI 3 (very_high, fermented), tyramine high, glutamates high
-  { name: "Soy Sauce", subcategory: "Sauces & Condiments", isCommon: true, trigger: { oxalate: "low", histamine: "very_high", lectin: "moderate", nightshade: false, fodmap: "low", salicylate: "low", amines: "high", glutamates: "high", tyramine: "high", phytoestrogens: "high" } },
-  // Hot sauce: SIGHI 2 (high, contains vinegar + nightshade peppers)
-  { name: "Hot Sauce", subcategory: "Sauces & Condiments", isCommon: true, trigger: { oxalate: "low", histamine: "high", lectin: "moderate", nightshade: true, fodmap: "low", salicylate: "high" } },
+  { name: "Turmeric", subcategory: "Dried Spices", isCommon: true },
+  { name: "Ginger", subcategory: "Dried Spices", isCommon: true },
+  { name: "Cinnamon", subcategory: "Dried Spices", isCommon: true },
+  { name: "Black Pepper", subcategory: "Dried Spices", isCommon: true },
+  { name: "Salt", subcategory: "Dried Spices", isCommon: true },
+  { name: "Rosemary", subcategory: "Fresh Herbs", isCommon: true },
+  { name: "Basil", subcategory: "Fresh Herbs", isCommon: true },
+  { name: "Oregano", subcategory: "Dried Spices", isCommon: true },
+  { name: "Cumin", subcategory: "Dried Spices", isCommon: true },
+  { name: "Garlic Powder", subcategory: "Dried Spices", isCommon: true },
+  { name: "Apple Cider Vinegar", subcategory: "Vinegars & Fermented", isCommon: true },
+  { name: "Soy Sauce", subcategory: "Sauces & Condiments", isCommon: true },
+  { name: "Hot Sauce", subcategory: "Sauces & Condiments", isCommon: true, nightshade: true },
 ];
 
 // ─── Symptoms ───────────────────────────────────────────────────────────
@@ -705,7 +612,7 @@ async function seedFoodSubcategories() {
 }
 
 async function seedFoods() {
-  log("Seeding foods and trigger properties...");
+  log("Seeding foods (no ratings)...");
   let count = 0;
 
   for (let i = 0; i < FOODS.length; i++) {
@@ -728,38 +635,17 @@ async function seedFoods() {
       RETURNING id
     `;
 
-    // If it was a new insert, also insert trigger properties
+    // New foods start unrated; only nightshade (botanical family) is set.
     if (inserted) {
-      const t = food.trigger;
       await sql`
-        INSERT INTO food_trigger_properties (
-          food_id, oxalate, histamine, lectin, nightshade, fodmap,
-          salicylate, amines, glutamates, sulfites, goitrogens,
-          purines, phytoestrogens, phytates, tyramine
-        )
-        VALUES (
-          ${inserted.id},
-          ${t.oxalate || "unknown"},
-          ${t.histamine || "unknown"},
-          ${t.lectin || "unknown"},
-          ${t.nightshade ?? false},
-          ${t.fodmap || "unknown"},
-          ${t.salicylate || "unknown"},
-          ${t.amines || "unknown"},
-          ${t.glutamates || "unknown"},
-          ${t.sulfites || "unknown"},
-          ${t.goitrogens || "unknown"},
-          ${t.purines || "unknown"},
-          ${t.phytoestrogens || "unknown"},
-          ${t.phytates || "unknown"},
-          ${t.tyramine || "unknown"}
-        )
+        INSERT INTO food_trigger_properties (food_id, nightshade)
+        VALUES (${inserted.id}, ${food.nightshade ?? false})
         ON CONFLICT DO NOTHING
       `;
       count++;
     }
   }
-  log(`  -> ${count} new foods with trigger properties`);
+  log(`  -> ${count} new foods`);
 }
 
 async function seedProtocols() {

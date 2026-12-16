@@ -48,9 +48,9 @@ function citationError(missing: string[]) {
     error:
       `Missing source citations for: ${missing.join(", ")}. ` +
       'Include a "sources" object with one entry per updated property (or a "default" entry covering all of them), ' +
-      "each shaped { source, ref? } and naming the framework you actually consulted - e.g. SIGHI for histamine/amines, " +
-      "RPAH/FAILSAFE for salicylates/amines/glutamates, Harvard or Trying Low Oxalates lists for oxalate, published " +
-      "FODMAP lists, or botanical/compositional classification. Never invent a citation - if you have no real source, " +
+      "each shaped { source, ref? } and naming an open source: a peer-reviewed study (PMID or DOI), public government " +
+      "data (e.g. USDA, NIH, EFSA), or botanical/compositional classification. Never use commercial or proprietary " +
+      "food lists. Never invent a citation - if you have no real source, " +
       "say so instead of writing the value.",
   };
 }

@@ -60,7 +60,7 @@ function amountNote(result: RatingResult): string {
   return `: ${main}${serving}`;
 }
 
-/** e.g. "Sorbitol 2.3 g per serving (low is under 0.2 g); Monash cutoffs". */
+/** e.g. "Sorbitol 2.3 g per serving (low is under 0.2 g). Cutoffs: Varney 2017". */
 function fodmapNote(result: RatingResult): string {
   const d = result.fodmap!;
   const g = (n: number) => (n >= 1 ? n.toFixed(1) : n.toFixed(2)).replace(/\.?0+$/, "") || "0";
@@ -68,7 +68,7 @@ function fodmapNote(result: RatingResult): string {
   const what = over.length
     ? over.map((c) => `${FODMAP_LABELS[c.name] ?? c.name} ${g(c.grams)} g per serving (low is under ${g(c.cutoff)} g)`).join("; ")
     : `Under every cutoff per serving across ${result.counted} lab tests`;
-  return `${what}. Cutoffs: Monash University (Varney 2017)`;
+  return `${what}. Cutoffs: Varney 2017`;
 }
 
 /** "not detected to 5130 mg/kg" for an override's note. */
@@ -113,7 +113,7 @@ export function citationFor(
     : result.flags.includes("admin_override")
     ? `Results vary widely across ${result.counted} lab test${result.counted === 1 ? "" : "s"}${
         result.range ? ` (${rangeNote(result)})` : ""
-      }; rated on the higher results${result.fodmap ? ". Cutoffs: Monash University (Varney 2017)" : ""}`
+      }; rated on the higher results${result.fodmap ? ". Cutoffs: Varney 2017" : ""}`
     : result.fodmap && result.method !== "reported"
     ? fodmapNote(result)
     : result.method === "median"

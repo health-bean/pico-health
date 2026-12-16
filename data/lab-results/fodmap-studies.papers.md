@@ -1,10 +1,10 @@
 # FODMAP lab data: papers (fodmap-studies.json)
 
-No Monash FODMAP app or website data was used.
+No proprietary or commercial FODMAP list, app or website data was used.
 
-## Cutoffs (Monash per-serving "high" thresholds)
+## Cutoffs (per-serving "high" thresholds)
 
-**Original source:** Varney J, Barrett J, Scarlata K, Catsos P, Gibson PR, Muir JG. FODMAPs: food composition, defining cutoff values and international application. *J Gastroenterol Hepatol.* 2017;32 Suppl 1:53-61. doi:10.1111/jgh.13698 (PMID 28244665).
+**Original source:** Varney J, et al. FODMAPs: food composition, defining cutoff values and international application. *J Gastroenterol Hepatol.* 2017;32 Suppl 1:53-61. doi:10.1111/jgh.13698 (PMID 28244665).
 - I read only the abstract this session. It names the components that have cutoffs (fructans + GOS as oligosaccharides, mannitol, sorbitol, lactose, and fructose in excess of glucose) and says the cutoffs are per typical serving. The abstract gives no numbers.
 - Unpaywall lists a free Wiley PDF, but this session's fetch tooling couldn't retrieve it. The numbers below are therefore **second-hand**.
 
@@ -106,4 +106,4 @@ Per serving, per sitting. Low if below:
 - Sorbitol or mannitol: <0.20 g each; total polyols <0.40 g
 - Excess fructose (fructose − glucose): <0.15 g; <0.40 g for fresh fruit/veg when it is the only FODMAP present
 - Lactose: <1.00 g
-Table 2 gives worked per-serve examples (Monash data): apple pink lady 165 g, orange 130 g, mushroom 74 g, onion 36 g, zucchini 66 g, wheat bread 49 g, GF bread, quinoa pasta 155 g cooked, haricot beans 88 g boiled.
+Table 2 gives worked per-serve examples: apple pink lady 165 g, orange 130 g, mushroom 74 g, onion 36 g, zucchini 66 g, wheat bread 49 g, GF bread, quinoa pasta 155 g cooked, haricot beans 88 g boiled.

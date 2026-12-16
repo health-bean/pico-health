@@ -7,7 +7,7 @@
  },
  "license": "US federal government work. NIDDK copyright page (https://www.niddk.nih.gov/copyright, read 2026-11-02): \"The majority of information on this site is copyright free and can be freely downloaded and reproduced. Content reproduced without changes should acknowledge the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) as the source.\" Exceptions are co-sponsored documents, logos and licensed graphics, which 'generally ... will include a copyright statement'; this page carries none. Page footer: 'This content is provided as a service of the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), part of the National Institutes of Health.'",
  "use": "data",
- "derivedFromMonash": null,
+ "derivedFromProprietaryList": null,
  "termsNotice": "Acknowledge NIDDK as the source. If text is edited, NIDDK/NIH logos must be removed and content must not imply endorsement. The page cites no source for the food list (its only reference is the Dietary Guidelines, for fiber). It lists only foods that CONTAIN FODMAPs (no low list) and gives no serving sizes. Page says 'Last Reviewed November 2017'.",
  "entries": [
   {

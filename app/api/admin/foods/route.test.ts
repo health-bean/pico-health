@@ -87,7 +87,7 @@ describe("PATCH /api/admin/foods", () => {
 
   it("manual console edit sets founder_set with the default source and merges sources", async () => {
     vi.mocked(db.select).mockReturnValueOnce(
-      chain([{ id: "tp-1", sources: { oxalate: { source: "Harvard oxalate list" } } }])
+      chain([{ id: "tp-1", sources: { oxalate: { source: "Siener 2006" } } }])
     );
     const setMock = mockUpdate();
 
@@ -100,7 +100,7 @@ describe("PATCH /api/admin/foods", () => {
         reviewStatus: "founder_set",
         updatedAt: expect.any(Date),
         sources: {
-          oxalate: { source: "Harvard oxalate list" },
+          oxalate: { source: "Siener 2006" },
           histamine: { source: "Founder/manual", ref: "admin console edit" },
         },
       })
@@ -116,7 +116,7 @@ describe("PATCH /api/admin/foods", () => {
         foodId,
         property: "fodmap",
         value: "high",
-        sources: { fodmap: { source: "Monash FODMAP app", ref: "2026 edition" } },
+        sources: { fodmap: { source: "NIH (NIDDK)", ref: "2026 edition" } },
       })
     );
     expect(res.status).toBe(200);
@@ -124,7 +124,7 @@ describe("PATCH /api/admin/foods", () => {
     expect(setMock).toHaveBeenCalledWith(
       expect.objectContaining({
         reviewStatus: "founder_set",
-        sources: { fodmap: { source: "Monash FODMAP app", ref: "2026 edition" } },
+        sources: { fodmap: { source: "NIH (NIDDK)", ref: "2026 edition" } },
       })
     );
   });

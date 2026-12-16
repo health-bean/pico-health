@@ -4,7 +4,7 @@
  * The rule, applied the same way to every food:
  * - Excluded results don't count.
  * - Results 20+ years older than the newest one are reference only.
- * - Lab amounts beat list levels (e.g. SIGHI) when both exist.
+ * - Lab amounts beat list levels (e.g. a public government list) when both exist.
  * - Amounts: take the middle value (median) and rank it with the
  *   property's bands, either per serving (oxalate) or by concentration
  *   (histamine, tyramine: how much is in the food, mg/kg). The amount per serving is
@@ -67,7 +67,7 @@ export interface RatingInput {
 export interface RatingResult {
   /** The app-wide level, or null when there's nothing to go on (→ "unknown"). */
   level: Level | null;
-  /** Fine-grained band for amount rules, e.g. "VH+". */
+  /** Fine-grained band for amount rules, e.g. "VH". */
   band: string | null;
   method: "median" | "reported" | null;
   median: number | null;
@@ -122,22 +122,22 @@ interface AmountRule {
 }
 
 /**
- * Ranking rules for lab amounts, per property. Oxalate bands are inferred
- * from Sally K. Norton's published ranks (mg per serving; matched 22 of 24
- * test foods). Other properties get bands once we have their data.
+ * Ranking rules for lab amounts, per property.
+ * Oxalate, mg per serving: low under 4, moderate 4–10, high 10 or more
+ * (Lange JN et al. Can J Urol 2013;20(5):6922-6, PMID 24128830, Table 1).
+ * Very high = one serving reaches that paper's whole daily goal (under 75 mg).
+ * Other properties get bands once we have their data.
  */
 export const AMOUNT_RULES: Partial<Record<FoodProperty, AmountRule>> = {
   oxalate: {
     basis: "serving",
     unit: "mg",
     bands: [
-      { below: 1.5, band: "VL", level: "low" },
-      { below: 4.5, band: "L", level: "low" },
-      { below: 11.5, band: "M", level: "moderate" },
-      { below: 23, band: "H", level: "high" },
-      { below: 60, band: "VH", level: "very_high" },
+      { below: 4, band: "L", level: "low" },
+      { below: 10, band: "M", level: "moderate" },
+      { below: 75, band: "H", level: "high" },
     ],
-    top: { band: "VH+", level: "very_high" },
+    top: { band: "VH", level: "very_high" },
   },
   // Histamine content, mg/kg (approved 2026-11-02). 100/200 mg/kg are the EU
   // legal limits for fish; there is no agreed safe dose for histamine
@@ -171,12 +171,10 @@ export const AMOUNT_RULES: Partial<Record<FoodProperty, AmountRule>> = {
 
 export const BAND_LABELS: Record<string, string> = {
   ND: "Not detected",
-  VL: "Very low",
   L: "Low",
   M: "Medium",
   H: "High",
   VH: "Very high",
-  "VH+": "Extreme",
 };
 
 /** Results this many years older than the newest are reference only. */
@@ -207,8 +205,7 @@ function isLevel(v: string | null): v is Level {
 
 /**
  * FODMAP: several sugars, each with its own per-serving cutoff (Varney J et
- * al. J Gastroenterol Hepatol 2017;32 Suppl 1:53-61, Table 1; Monash
- * University). A serving is high if any one is at or over its cutoff, low
+ * al. J Gastroenterol Hepatol 2017;32 Suppl 1:53-61, Table 1). A serving is high if any one is at or over its cutoff, low
  * only if every relevant sugar was tested and is under. The cutoffs only
  * separate low from high, so there is no "moderate".
  */

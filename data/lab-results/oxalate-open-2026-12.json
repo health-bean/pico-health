@@ -1,0 +1,243 @@
+{
+ "property": "oxalate",
+ "source": {
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov"
+ },
+ "note": "Open replacements (2026-12-16) for oxalate results that came from a removed proprietary compilation, plus new foods. Values read in CC BY full texts or quoted with the original cited in CC BY reviews (Siener 2021 Nutrients PMC8229448; Salgado 2023 Foods 12:3201). Pooled-group means, dry-weight spice values with a data-integrity concern, and soluble-only values were left out.",
+ "foods": [
+  {
+   "food": "Almonds",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 383,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "not stated (nuts)",
+     "sampleDescription": "Almond, Germany, HPLC-enzyme-reactor — Siener 2021 Nutrients Table 3 'Oxalate-rich foods', Nuts and Cocoa: 'Almond | 383 | [55]'",
+     "citation": "Hönow R, Hesse A. Comparison of extraction methods for the determination of soluble and total oxalate in foods by HPLC-enzyme-reactor. Food Chem. 2002;78(4):511-521.",
+     "citationUrl": "https://doi.org/10.1016/S0308-8146(02)00212-1",
+     "studyYear": 2002,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Pistachios",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 56.5,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "not stated",
+     "sampleDescription": "Pistachio, Germany, HPLC-enzyme-reactor — Siener 2021 Nutrients Table 3: 'Pistachio | 56.5 | [55]'",
+     "citation": "Hönow R, Hesse A. Comparison of extraction methods for the determination of soluble and total oxalate in foods by HPLC-enzyme-reactor. Food Chem. 2002;78(4):511-521.",
+     "citationUrl": "https://doi.org/10.1016/S0308-8146(02)00212-1",
+     "studyYear": 2002,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Bell Pepper",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 11,
+     "unit": "mg",
+     "solublePct": 55,
+     "preparation": "raw",
+     "sampleDescription": "Peppers (red), Capsicum annuum var. grossum, Egypt, n=3 — Table 4: Peppers (red) total (Kit) 11±0.82, soluble (Kit) 6±.05; AOAC total 10±0.6",
+     "citation": "Abdel-Moemin AR. Oxalate content of Egyptian grown fruits and vegetables and daily common herbs. J Food Res. 2014;3(3):66-77.",
+     "citationUrl": "https://doi.org/10.5539/jfr.v3n3p66",
+     "studyYear": 2014,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "valuePer100g": 10,
+     "unit": "mg",
+     "solublePct": 70,
+     "preparation": "raw",
+     "sampleDescription": "Peppers (green), Capsicum annuum var. grossum, Egypt, n=3 — Table 4: Peppers (green) total (Kit) 10±034 [sic], soluble (Kit) 7±0.33; AOAC total 11±0.43",
+     "citation": "Abdel-Moemin AR. Oxalate content of Egyptian grown fruits and vegetables and daily common herbs. J Food Res. 2014;3(3):66-77.",
+     "citationUrl": "https://doi.org/10.5539/jfr.v3n3p66",
+     "studyYear": 2014,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Potato",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 27,
+     "unit": "mg",
+     "solublePct": 78,
+     "preparation": "raw",
+     "sampleDescription": "Potatoes, Solanum tuberosum, Egypt, n=3 — Table 5: Potatoes total (Kit) 27±0.08, soluble 21±0.04; AOAC total 30±0.56",
+     "citation": "Abdel-Moemin AR. Oxalate content of Egyptian grown fruits and vegetables and daily common herbs. J Food Res. 2014;3(3):66-77.",
+     "citationUrl": "https://doi.org/10.5539/jfr.v3n3p66",
+     "studyYear": 2014,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Swiss Chard",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 812,
+     "unit": "mg",
+     "solublePct": 74,
+     "preparation": "raw",
+     "sampleDescription": "Swiss chard, Beta vulgaris subsp. cicla, Egypt, n=3 — Table 6: Swiss chard total (Kit) 812±3.54, soluble 600±40.87; AOAC 800/570",
+     "citation": "Abdel-Moemin AR. Oxalate content of Egyptian grown fruits and vegetables and daily common herbs. J Food Res. 2014;3(3):66-77.",
+     "citationUrl": "https://doi.org/10.5539/jfr.v3n3p66",
+     "studyYear": 2014,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Green Peas",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 38,
+     "unit": "mg",
+     "solublePct": 58,
+     "preparation": "raw (fresh immature seeds)",
+     "sampleDescription": "Green pea, immature (wax-stage) seeds, fresh, Poland — Abstract: 'Fresh broad bean seeds contained 53 mg total oxalates in 100 g fresh matter; pea 38 mg ... Soluble oxalates comprised 53, 58 and 72% of total'",
+     "citation": "Słupski J, Lisiewska Z, Gębczyński P, Skoczeń-Słupska R. Total and soluble oxalate content in legume vegetables used in the preparation of frozen products for consumption. Int J Food Sci Technol. 2011;46(9):1816-1822.",
+     "citationUrl": "https://doi.org/10.1111/j.1365-2621.2011.02683.x",
+     "studyYear": 2011,
+     "excluded": false,
+     "exclusionNote": null
+    },
+    {
+     "valuePer100g": 7,
+     "unit": "mg",
+     "solublePct": 57,
+     "preparation": "raw",
+     "sampleDescription": "Peas (Pisum sativum), green, Egypt, n=3 — Table 3: Peas (green) total (Kit) 7±0.33, soluble 4±0.67; AOAC 8/5",
+     "citation": "Abdel-Moemin AR. Oxalate content of Egyptian grown fruits and vegetables and daily common herbs. J Food Res. 2014;3(3):66-77.",
+     "citationUrl": "https://doi.org/10.5539/jfr.v3n3p66",
+     "studyYear": 2014,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Corn",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 12.5,
+     "unit": "mg",
+     "solublePct": 48,
+     "preparation": "raw (seeds)",
+     "sampleDescription": "Corn, Zea mays subsp. mays (baladi corn seeds), Egypt, n=3 — Table 4: Corn total (Kit) 12.5±0.23, soluble 6±54 [sic]; AOAC 12/4",
+     "citation": "Abdel-Moemin AR. Oxalate content of Egyptian grown fruits and vegetables and daily common herbs. J Food Res. 2014;3(3):66-77.",
+     "citationUrl": "https://doi.org/10.5539/jfr.v3n3p66",
+     "studyYear": 2014,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Zucchini",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 6,
+     "unit": "mg",
+     "solublePct": 67,
+     "preparation": "raw",
+     "sampleDescription": "Courgette, Cucurbita pepo, Egypt, n=3 — Table 3: Courgette total (Kit) 6±0.40, soluble 4±0.09; AOAC 8/6",
+     "citation": "Abdel-Moemin AR. Oxalate content of Egyptian grown fruits and vegetables and daily common herbs. J Food Res. 2014;3(3):66-77.",
+     "citationUrl": "https://doi.org/10.5539/jfr.v3n3p66",
+     "studyYear": 2014,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Turnip",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 2.5,
+     "unit": "mg",
+     "solublePct": 80,
+     "preparation": "raw",
+     "sampleDescription": "Turnip, Brassica rapa var. rapa, Egypt, n=3 — Table 3: Turnip total (Kit) 2.5±0.07, soluble 2±0.05; AOAC 4.5/3",
+     "citation": "Abdel-Moemin AR. Oxalate content of Egyptian grown fruits and vegetables and daily common herbs. J Food Res. 2014;3(3):66-77.",
+     "citationUrl": "https://doi.org/10.5539/jfr.v3n3p66",
+     "studyYear": 2014,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Green Peas",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 6.2,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "canned",
+     "sampleDescription": "Peas, green, canned — Germany, HPLC-enzyme-reactor; value quoted in Salgado N et al. 2023 review (Foods 12:3201, Table 5)",
+     "citation": "Hönow R, Hesse A. Comparison of extraction methods for the determination of soluble and total oxalate in foods by HPLC-enzyme-reactor. Food Chem. 2002;78:511–521.",
+     "citationUrl": "https://doi.org/10.1016/S0308-8146(02)00212-1",
+     "studyYear": 2002,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Swiss Chard",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 291.1,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "boiled (leaves)",
+     "sampleDescription": "Silverbeet leaves, boiled — New Zealand, HPLC; value quoted in Salgado N et al. 2023 review (Foods 12:3201, Table 5)",
+     "citation": "Savage GP, Vanhanen L, Mason SM, et al. Effect of cooking on the soluble and insoluble oxalate content of some New Zealand foods. J Food Compos Anal. 2000;13(3):201–206.",
+     "citationUrl": "https://doi.org/10.1006/jfca.2000.0879",
+     "studyYear": 2000,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  }
+ ]
+}

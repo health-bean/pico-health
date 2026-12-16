@@ -5,8 +5,8 @@
  * Safe to re-run: identical results already stored are skipped. Sets a food's
  * serving size only if it has none. Dry run by default.
  *
- *   npx tsx scripts/import-lab-results.ts data/lab-results/oxalate-norton-errata-2024.json
- *   npx tsx scripts/import-lab-results.ts data/lab-results/oxalate-norton-errata-2024.json --apply
+ *   npx tsx scripts/import-lab-results.ts data/lab-results/oxalate-siener.json
+ *   npx tsx scripts/import-lab-results.ts data/lab-results/oxalate-siener.json --apply
  *
  * Reads DATABASE_URL from the environment (or .env.local).
  */

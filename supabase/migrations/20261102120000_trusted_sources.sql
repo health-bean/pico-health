@@ -22,17 +22,12 @@ create unique index if not exists trusted_sources_name_idx on trusted_sources (n
 
 alter table trusted_sources enable row level security;
 
--- Starting list (2026-11-02 decisions): PubMed for research, SIGHI for histamine.
+-- Starting list: PubMed for peer-reviewed research.
 insert into trusted_sources (name, url, trusted_for, use_as, notes, created_by)
 values
   ('PubMed', 'https://pubmed.ncbi.nlm.nih.gov',
    '{oxalate,histamine,lectin,nightshade,fodmap,salicylate,amines,glutamates,sulfites,goitrogens,purines,phytoestrogens,phytates,tyramine}',
    'data',
    'Peer-reviewed research. Prefer the most recent measurement; older studies only as references when newer data exists.',
-   'seed'),
-  ('SIGHI', 'https://histaminintoleranz.ch/en/downloads.html',
-   '{histamine,amines}',
-   'data',
-   'Swiss Interest Group Histamine Intolerance food compatibility list. Tolerance scores (0-3) from clinical experience, not lab measurements. Use the detailed list, not the simplified one.',
    'seed')
 on conflict do nothing;

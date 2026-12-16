@@ -51,7 +51,7 @@ The only tracker that correlates at the **food-property level** (histamine, oxal
 
 ## Evidence on Hand
 
-- 320 curated foods with clinical trigger properties, each property cited against SIGHI, RPAH, Harvard-TLO, or published FODMAP lists. All are `ai_proposed`; **none has been practitioner-reviewed yet**, so copy must not claim clinical review. Curation queue at `/admin/foods` ranks gaps by real log volume.
+- Curated foods whose trigger levels come only from open sources: lab measurements in peer-reviewed studies and public government data (USDA, NIH, EFSA). Proprietary or commercial food lists are never used, cited or named. **No rating has been practitioner-reviewed yet**, so copy must not claim clinical review. Curation queue at `/admin/foods` ranks gaps by real log volume.
 - USDA FoodData Central integration (380K foods).
 - 9 built-in protocols with phases and rules.
 - Demo account (demo@picohealth.app) with 60 days of seeded AIP data containing known trigger relationships (`scripts/seed-demo-data.sql`, local only).

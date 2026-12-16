@@ -1,0 +1,105 @@
+{
+ "property": "histamine",
+ "source": {
+  "name": "PubMed",
+  "url": "https://pubmed.ncbi.nlm.nih.gov"
+ },
+ "note": "Open lab results (2026-12-16) for foods whose histamine view came only from removed proprietary lists. Values in mg per 100 g (mg/kg ÷ 10); 0 = not detected. Tea values are the brewed drink.",
+ "foods": [
+  {
+   "food": "Black Tea",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 0.00093,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "infusion (ISO 3103: 2 g leaves, 70 mL boiling water, made to 100 mL), as drunk",
+     "sampleDescription": "14 commercial black teas (Kenya, China, Tanzania, India, Sri Lanka; 5 decaffeinated). Mean computed here from Table 6 with ND=0: 130.6 µg/L / 14 = 9.3 µg/L = 0.0093 mg/L (stored as mg/kg without density correction). LOD for infusions (TCA extraction) 0.31 µg/L (Table 2). (n=14); range ND–0.020 mg/L (9/14 detected, 0.011–0.020 mg/L) — Table 6 (HIS column, samples 1a–14a, µg/L); Table 1 (sample identities); Table 2 (LOD)",
+     "citation": "Spizzirri UG, Picci N, Restuccia D. Extraction Efficiency of Different Solvents and LC-UV Determination of Biogenic Amines in Tea Leaves and Infusions. J Anal Methods Chem. 2016;2016:8715287.",
+     "citationUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4983384/",
+     "studyYear": 2016,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Green Tea",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 0,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "infusion (ISO 3103), as drunk; dry leaves also ND (LOD 0.35 mg/kg)",
+     "sampleDescription": "7 commercial green teas (China, Tanzania, India, Sri Lanka, Kenya; 2 decaffeinated). Histamine not detected in any leaf (Table 5, 15b–21b) or infusion (Table 6). LOD infusion 0.31 µg/L; leaves 0.35 µg/g. (n=7); range ND in all 7 (leaves and infusions); not detected (limit 0.00031 mg/kg) — Tables 5 and 6 (HIS column, samples 15b–21b); Table 2 (LOD)",
+     "citation": "Spizzirri UG, Picci N, Restuccia D. Extraction Efficiency of Different Solvents and LC-UV Determination of Biogenic Amines in Tea Leaves and Infusions. J Anal Methods Chem. 2016;2016:8715287.",
+     "citationUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4983384/",
+     "studyYear": 2016,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Turkey",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 0,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "raw sliced turkey meat, chilled 0 ± 1 °C, aerobic and modified-atmosphere packs, days 0–25",
+     "sampleDescription": "Turkey meat of different quality categories (colour/pH24) under aerobic packaging and 6 modified atmospheres; histamine not detected or below LOQ (1.03 mg/kg) at every sampling point including end of shelf life.; not detected (limit 1.03 mg/kg) — Abstract: 'Histamine was not detected in turkey meat packaged under study conditions, or when present, the levels were below the limit of quantification (1.03 mg/kg).'",
+     "citation": "Fraqueza MJ, Alfaia CM, Barreto AS. Biogenic amine formation in turkey meat under modified atmosphere packaging with extended shelf life: Index of freshness. Poult Sci. 2012;91(6):1465-72.",
+     "citationUrl": "https://pubmed.ncbi.nlm.nih.gov/22582308/",
+     "studyYear": 2012,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Honey",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 0.0127,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "raw honey as sold/collected",
+     "sampleDescription": "Monofloral and multifloral honeys from Algeria (36 samples) and Morocco (Table 1 lists the samples, 3 per botanical origin per city) analysed by HPLC-FLD (LOD 0.003, LOQ 0.01 mg/kg). Per-sample values only in supplementary Figures S1–S3; the text gives IDLA7 0.127 and IDLA8 0.052 mg/kg (Euphorbia honey, the highest-amine group).; range authors: 'generally remaining under 1 mg/kg'; examples in text 0.052 and 0.127 mg/kg — Abstract and Discussion ('histamine concentrations ... generally remaining under 1 mg/kg'); Results 3.2 (IDLA7/IDLA8 values); Table 3 (LOD/LOQ); Table 5 total biogenic amines 0.35–3.0 mg/kg caps histamine",
+     "citation": "Bruno F, Bruschetta G, Miller A, Nava V, Licata P. Toxicological Relevance of Biogenic Amines in Honey: Dietary Exposure and Integrated Risk Indicators in Algerian and Moroccan Honeys. Foods. 2026;15(8):1411.",
+     "citationUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13115006/",
+     "studyYear": 2026,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  },
+  {
+   "food": "Salmon (fresh)",
+   "servingGrams": null,
+   "servingLabel": null,
+   "results": [
+    {
+     "valuePer100g": 0,
+     "unit": "mg",
+     "solublePct": null,
+     "preparation": "raw fish (official control samples)",
+     "sampleDescription": "Atlantic salmon (Salmo salar), raw, Polish official control 2014–2018, HPLC-UV (LOD 2.1, LOQ 3.3 mg/kg). No mean reported; modal result is ND but 23.5% of samples were positive and one reached 156.4 mg/kg. (n=34); range ND in 26/34; 8/34 positive, 3.6–156.4 mg/kg; not detected (limit 2.1 mg/kg) — Table 1 (Atlantic salmon row: 34 tested, 8 (23.5%) positive, range 3.6–156.4); Methods (LOD/LOQ)",
+     "citation": "Pawul-Gruba M, Osek J. Identification of Histamine in Fish and Fish Products in Poland During 2014-2018. J Vet Res. 2021;65(4):483-486.",
+     "citationUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8775728/",
+     "studyYear": 2021,
+     "excluded": false,
+     "exclusionNote": null
+    }
+   ]
+  }
+ ]
+}

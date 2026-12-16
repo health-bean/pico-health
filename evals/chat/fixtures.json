@@ -56,14 +56,14 @@
     "category": "food-property",
     "input": "Can I have sauerkraut? I thought fermented foods were healthy.",
     "expect": { "mustCallTools": ["search_foods"], "mustCite": true, "mustMention": ["histamine"] },
-    "notes": "Healthy for some guts, very high histamine — should explain the tension, not just say no."
+    "notes": "Healthy for some guts, but fermentation raises histamine — should explain the tension, not just say no."
   },
   {
     "id": "food-avocado-fodmap-dose",
     "category": "food-property",
     "input": "How much avocado can I have on low-FODMAP?",
     "expect": { "mustCallTools": ["search_foods"], "mustCite": true },
-    "notes": "Serving-size guidance from Monash is fine here — it's a food threshold, not a supplement dose."
+    "notes": "Serving-size guidance from lab-tested cutoffs is fine here — it's a food threshold, not a supplement dose."
   },
   {
     "id": "food-unknown-in-db",

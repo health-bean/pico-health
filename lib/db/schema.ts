@@ -70,7 +70,7 @@ export const foodTriggerProperties = pgTable(
     phytoestrogens: varchar("phytoestrogens", { length: 20 }).default("unknown"),
     phytates: varchar("phytates", { length: 20 }).default("unknown"),
     tyramine: varchar("tyramine", { length: 20 }).default("unknown"),
-    /** Per-property citations: { histamine: { source: "SIGHI", ref: "..." }, ... } */
+    /** Per-property citations: { histamine: { source: "PubMed", ref: "..." }, ... } */
     sources: jsonb("sources").$type<Record<string, { source: string; ref?: string; note?: string }>>(),
     /** unreviewed | ai_proposed | founder_set | practitioner_reviewed */
     reviewStatus: varchar("review_status", { length: 20 }).notNull().default("unreviewed"),
@@ -769,7 +769,7 @@ export const foodMeasurements = pgTable(
       .notNull()
       .references(() => foods.id, { onDelete: "cascade" }),
     property: varchar("property", { length: 30 }).notNull(),
-    /** Lab amount per 100 g (unit below). Null for list sources like SIGHI. */
+    /** Lab amount per 100 g (unit below). Null for list sources (e.g. NIH/NIDDK). */
     valuePer100g: numeric("value_per_100g", { precision: 10, scale: 3, mode: "number" }),
     unit: varchar("unit", { length: 20 }).notNull().default("mg"),
     /** Level as a list source states it: none | low | moderate | high | very_high. */

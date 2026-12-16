@@ -65,7 +65,7 @@ To compare models/providers on real data before changing a default, use `npm run
   - Every number that matters is a count first ("14 of 15 days"); a % only sits beside its count.
 
 ## Data: food trigger properties
-`food_trigger_properties` carries provenance: `sources` (per-property citations), `reviewStatus` (`unreviewed` | `ai_proposed` | `founder_set` | `practitioner_reviewed`), `reviewedBy`, `reviewedAt`. 320 curated foods (all currently `ai_proposed`, cited against SIGHI/RPAH/Harvard-TLO/published FODMAP lists), awaiting practitioner review. AI-agent property writes require a citation or are rejected; manual console edits are `founder_set`. Curation queue at `/admin/foods` (Needs curation tab) ranks missing-property foods by real log volume. See `docs/pico-health-admin-handbook` (also in Notion) for the review workflow.
+`food_trigger_properties` carries provenance: `sources` (per-property citations), `reviewStatus` (`unreviewed` | `ai_proposed` | `founder_set` | `practitioner_reviewed`), `reviewedBy`, `reviewedAt`. Ratings are computed from `food_measurements` (lab results from peer-reviewed studies and public government data only), awaiting practitioner review. **Never use, store, cite or name proprietary or commercial food lists, apps, handbooks or courses** — not as data, not as an admin cross-check, not in comments. AI-agent property writes require a citation or are rejected; manual console edits are `founder_set`. Curation queue at `/admin/foods` (Needs curation tab) ranks missing-property foods by real log volume. See `docs/pico-health-admin-handbook` (also in Notion) for the review workflow.
 
 ## Key Conventions
 - API auth: `getSessionFromCookies()` in every route handler

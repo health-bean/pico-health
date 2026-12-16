@@ -16,7 +16,7 @@ function m(over: Partial<MeasurementInput>): MeasurementInput {
 }
 
 describe("computeRating — amounts (oxalate, per serving)", () => {
-  it("uses the middle value and ranks per serving (almonds, Norton test case)", () => {
+  it("uses the middle value and ranks per serving (almonds)", () => {
     const r = computeRating({
       property: "oxalate",
       servingGrams: 28,
@@ -24,26 +24,26 @@ describe("computeRating — amounts (oxalate, per serving)", () => {
     });
     expect(r.median).toBe(410);
     expect(r.perServing).toBeCloseTo(114.8);
-    expect(r.band).toBe("VH+");
+    expect(r.band).toBe("VH");
     expect(r.level).toBe("very_high");
     expect(r.range).toEqual([130, 470]);
     expect(r.counted).toBe(4);
-    // 130 mg/100g is "Very High" per serving, the rest "Extreme"
+    // 130 mg/100g is "High" per serving (36 mg), the rest "Very high"
     expect(r.flags).toContain("studies_disagree");
     expect(r.needsReview).toBe(true);
   });
 
-  it("matches Norton's bands at the edges", () => {
+  it("ranks at the band edges", () => {
     const at = (perServing: number) =>
       computeRating({ property: "oxalate", servingGrams: 100, measurements: [m({ valuePer100g: perServing })] }).band;
-    expect([at(1), at(4), at(10), at(21), at(45), at(75)]).toEqual(["VL", "L", "M", "H", "VH", "VH+"]);
+    expect([at(3.9), at(4), at(9.9), at(10), at(74.9), at(75)]).toEqual(["L", "M", "M", "H", "H", "VH"]);
   });
 
   it("maps bands onto the app's levels", () => {
     const level = (v: number) =>
       computeRating({ property: "oxalate", servingGrams: 100, measurements: [m({ valuePer100g: v })] }).level;
     expect([level(0), level(3), level(8), level(15), level(30), level(200)]).toEqual([
-      "low", "low", "moderate", "high", "very_high", "very_high",
+      "low", "low", "moderate", "high", "high", "very_high",
     ]);
   });
 
@@ -100,7 +100,7 @@ describe("computeRating — amounts (oxalate, per serving)", () => {
   });
 });
 
-describe("computeRating — list sources (e.g. SIGHI)", () => {
+describe("computeRating — list sources (e.g. NIH/NIDDK)", () => {
   it("uses the stated level", () => {
     const r = computeRating({ property: "histamine", servingGrams: null, measurements: [m({ reportedLevel: "high" })] });
     expect(r.level).toBe("high");
